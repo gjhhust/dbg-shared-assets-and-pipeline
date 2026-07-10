@@ -1,0 +1,47 @@
+{
+  "status": "concept_style_test",
+  "candidates": {
+    "A": {
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "mean_brightness_rgb": 161.44,
+      "dark_fraction": 0.07,
+      "mean_saturation": 0.2446,
+      "path": "assets/generated/v3/portraits/style_boards/a_first_version_bright.png",
+      "technical_pass": true
+    },
+    "B": {
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "mean_brightness_rgb": 158.36,
+      "dark_fraction": 0.056,
+      "mean_saturation": 0.2497,
+      "path": "assets/generated/v3/portraits/style_boards/b_impact_production_balance.png",
+      "technical_pass": true
+    },
+    "C": {
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "mean_brightness_rgb": 157.81,
+      "dark_fraction": 0.0974,
+      "mean_saturation": 0.2083,
+      "path": "assets/generated/v3/portraits/style_boards/c_modular_aura.png",
+      "technical_pass": true
+    }
+  },
+  "comparison_board_quick": "assets/generated/v3/review/portrait_style_v03_comparison.png",
+  "comparison_board_fullres": "assets/generated/v3/review/portrait_style_v03_fullres_vertical.png",
+  "v01_reference": {
+    "width": 1774,
+    "height": 887,
+    "mode": "RGB",
+    "mean_brightness_rgb": 142.0,
+    "dark_fraction": 0.1327,
+    "mean_saturation": 0.2583,
+    "path": "assets/generated/characters/style_exploration/four_classes_style_exploration_v5_saturated_dragon_mechanist.png"
+  },
+  "all_technical_pass": true
+}
