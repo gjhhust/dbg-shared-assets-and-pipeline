@@ -1,0 +1,873 @@
+{
+  "status": "concept_layer_separation_test",
+  "note": "Clean chroma extraction does not imply pixel-perfect AI layer registration.",
+  "directions": {
+    "a": {
+      "pass1": {
+        "martial_artist": {
+          "source": "assets/generated/v3/portraits/layer_tests/a/pass1/martial_artist_triptych.png",
+          "source_size": [
+            1774,
+            887
+          ],
+          "panel_size": [
+            586,
+            883
+          ],
+          "key_rgb": [
+            0,
+            255,
+            60
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.6645,
+            "key_pixel_mean_delta": 1.864,
+            "corner_mean_delta": 3.337,
+            "sampled_key_rgb": [
+              12,
+              247,
+              70
+            ],
+            "requested_key_delta": 17.55
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.5623,
+            "key_pixel_mean_delta": 3.38,
+            "corner_mean_delta": 1.14,
+            "sampled_key_rgb": [
+              12,
+              247,
+              69
+            ],
+            "requested_key_delta": 17.0
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.6603,
+            "opaque_fraction": 0.3258,
+            "partial_alpha_fraction": 0.0139,
+            "corner_alpha_max": 255
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.5501,
+            "opaque_fraction": 0.3948,
+            "partial_alpha_fraction": 0.0551,
+            "corner_alpha_max": 0
+          },
+          "reconstruction_mean_abs_difference": 26.717,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        },
+        "immortal_cultivator": {
+          "source": "assets/generated/v3/portraits/layer_tests/a/pass1/immortal_cultivator_triptych.png",
+          "source_size": [
+            2172,
+            724
+          ],
+          "panel_size": [
+            719,
+            720
+          ],
+          "key_rgb": [
+            255,
+            0,
+            212
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.7828,
+            "key_pixel_mean_delta": 2.068,
+            "corner_mean_delta": 3.301,
+            "sampled_key_rgb": [
+              246,
+              3,
+              183
+            ],
+            "requested_key_delta": 30.512
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.7491,
+            "key_pixel_mean_delta": 2.192,
+            "corner_mean_delta": 2.878,
+            "sampled_key_rgb": [
+              246,
+              4,
+              183
+            ],
+            "requested_key_delta": 30.627
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.7765,
+            "opaque_fraction": 0.2048,
+            "partial_alpha_fraction": 0.0187,
+            "corner_alpha_max": 0
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.736,
+            "opaque_fraction": 0.2095,
+            "partial_alpha_fraction": 0.0545,
+            "corner_alpha_max": 0
+          },
+          "reconstruction_mean_abs_difference": 19.094,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        },
+        "mechanist": {
+          "source": "assets/generated/v3/portraits/layer_tests/a/pass1/mechanist_triptych.png",
+          "source_size": [
+            2170,
+            725
+          ],
+          "panel_size": [
+            718,
+            721
+          ],
+          "key_rgb": [
+            255,
+            0,
+            212
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.7272,
+            "key_pixel_mean_delta": 2.072,
+            "corner_mean_delta": 4.367,
+            "sampled_key_rgb": [
+              249,
+              2,
+              195
+            ],
+            "requested_key_delta": 18.138
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.5653,
+            "key_pixel_mean_delta": 2.684,
+            "corner_mean_delta": 7.781,
+            "sampled_key_rgb": [
+              249,
+              2,
+              195
+            ],
+            "requested_key_delta": 18.138
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.7203,
+            "opaque_fraction": 0.2643,
+            "partial_alpha_fraction": 0.0153,
+            "corner_alpha_max": 46
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.5487,
+            "opaque_fraction": 0.3855,
+            "partial_alpha_fraction": 0.0658,
+            "corner_alpha_max": 255
+          },
+          "reconstruction_mean_abs_difference": 44.929,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        },
+        "nielong": {
+          "source": "assets/generated/v3/portraits/layer_tests/a/pass1/nielong_triptych.png",
+          "source_size": [
+            1672,
+            941
+          ],
+          "panel_size": [
+            552,
+            937
+          ],
+          "key_rgb": [
+            255,
+            23,
+            68
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.5911,
+            "key_pixel_mean_delta": 2.158,
+            "corner_mean_delta": 4.402,
+            "sampled_key_rgb": [
+              244,
+              2,
+              45
+            ],
+            "requested_key_delta": 33.03
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.5088,
+            "key_pixel_mean_delta": 2.425,
+            "corner_mean_delta": 1.604,
+            "sampled_key_rgb": [
+              244,
+              2,
+              45
+            ],
+            "requested_key_delta": 33.03
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.5858,
+            "opaque_fraction": 0.3831,
+            "partial_alpha_fraction": 0.0311,
+            "corner_alpha_max": 255
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.4968,
+            "opaque_fraction": 0.4415,
+            "partial_alpha_fraction": 0.0617,
+            "corner_alpha_max": 0
+          },
+          "reconstruction_mean_abs_difference": 43.032,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        }
+      },
+      "pass2": {
+        "martial_artist": {
+          "source": "assets/generated/v3/portraits/layer_tests/a/pass2/martial_artist_triptych.png",
+          "source_size": [
+            1774,
+            887
+          ],
+          "panel_size": [
+            586,
+            883
+          ],
+          "key_rgb": [
+            0,
+            255,
+            60
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.6652,
+            "key_pixel_mean_delta": 1.957,
+            "corner_mean_delta": 2.327,
+            "sampled_key_rgb": [
+              15,
+              239,
+              76
+            ],
+            "requested_key_delta": 27.148
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.5659,
+            "key_pixel_mean_delta": 3.302,
+            "corner_mean_delta": 1.878,
+            "sampled_key_rgb": [
+              16,
+              239,
+              76
+            ],
+            "requested_key_delta": 27.713
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.6624,
+            "opaque_fraction": 0.3261,
+            "partial_alpha_fraction": 0.0115,
+            "corner_alpha_max": 255
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.5532,
+            "opaque_fraction": 0.3919,
+            "partial_alpha_fraction": 0.055,
+            "corner_alpha_max": 0
+          },
+          "reconstruction_mean_abs_difference": 27.962,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        },
+        "immortal_cultivator": {
+          "source": "assets/generated/v3/portraits/layer_tests/a/pass2/immortal_cultivator_triptych.png",
+          "source_size": [
+            2172,
+            724
+          ],
+          "panel_size": [
+            719,
+            720
+          ],
+          "key_rgb": [
+            255,
+            0,
+            212
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.7843,
+            "key_pixel_mean_delta": 2.102,
+            "corner_mean_delta": 3.477,
+            "sampled_key_rgb": [
+              240,
+              2,
+              175
+            ],
+            "requested_key_delta": 39.975
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.7509,
+            "key_pixel_mean_delta": 2.398,
+            "corner_mean_delta": 1.854,
+            "sampled_key_rgb": [
+              241,
+              2,
+              175
+            ],
+            "requested_key_delta": 39.611
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.7799,
+            "opaque_fraction": 0.2005,
+            "partial_alpha_fraction": 0.0196,
+            "corner_alpha_max": 211
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.7393,
+            "opaque_fraction": 0.2084,
+            "partial_alpha_fraction": 0.0523,
+            "corner_alpha_max": 0
+          },
+          "reconstruction_mean_abs_difference": 19.647,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        },
+        "mechanist": {
+          "source": "assets/generated/v3/portraits/layer_tests/a/pass2/mechanist_triptych.png",
+          "source_size": [
+            2162,
+            727
+          ],
+          "panel_size": [
+            715,
+            723
+          ],
+          "key_rgb": [
+            255,
+            0,
+            212
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.7255,
+            "key_pixel_mean_delta": 2.833,
+            "corner_mean_delta": 4.497,
+            "sampled_key_rgb": [
+              241,
+              3,
+              187
+            ],
+            "requested_key_delta": 28.81
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.5725,
+            "key_pixel_mean_delta": 2.983,
+            "corner_mean_delta": 5.26,
+            "sampled_key_rgb": [
+              241,
+              3,
+              188
+            ],
+            "requested_key_delta": 27.946
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.7192,
+            "opaque_fraction": 0.2615,
+            "partial_alpha_fraction": 0.0193,
+            "corner_alpha_max": 255
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.5565,
+            "opaque_fraction": 0.379,
+            "partial_alpha_fraction": 0.0645,
+            "corner_alpha_max": 120
+          },
+          "reconstruction_mean_abs_difference": 44.904,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        },
+        "nielong": {
+          "source": "assets/generated/v3/portraits/layer_tests/a/pass2/nielong_triptych.png",
+          "source_size": [
+            1672,
+            941
+          ],
+          "panel_size": [
+            552,
+            937
+          ],
+          "key_rgb": [
+            255,
+            23,
+            68
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.5758,
+            "key_pixel_mean_delta": 2.591,
+            "corner_mean_delta": 4.89,
+            "sampled_key_rgb": [
+              234,
+              2,
+              41
+            ],
+            "requested_key_delta": 40.137
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.517,
+            "key_pixel_mean_delta": 2.641,
+            "corner_mean_delta": 2.514,
+            "sampled_key_rgb": [
+              234,
+              2,
+              41
+            ],
+            "requested_key_delta": 40.137
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.5672,
+            "opaque_fraction": 0.3985,
+            "partial_alpha_fraction": 0.0343,
+            "corner_alpha_max": 255
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.5074,
+            "opaque_fraction": 0.4362,
+            "partial_alpha_fraction": 0.0564,
+            "corner_alpha_max": 0
+          },
+          "reconstruction_mean_abs_difference": 46.6,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        }
+      }
+    },
+    "c": {
+      "pass1": {
+        "martial_artist": {
+          "source": "assets/generated/v3/portraits/layer_tests/c/pass1/martial_artist_triptych.png",
+          "source_size": [
+            1774,
+            887
+          ],
+          "panel_size": [
+            586,
+            883
+          ],
+          "key_rgb": [
+            0,
+            255,
+            60
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.6091,
+            "key_pixel_mean_delta": 1.96,
+            "corner_mean_delta": 2.493,
+            "sampled_key_rgb": [
+              6,
+              246,
+              67
+            ],
+            "requested_key_delta": 12.884
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.641,
+            "key_pixel_mean_delta": 2.532,
+            "corner_mean_delta": 2.27,
+            "sampled_key_rgb": [
+              5,
+              246,
+              66
+            ],
+            "requested_key_delta": 11.916
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.6072,
+            "opaque_fraction": 0.3821,
+            "partial_alpha_fraction": 0.0107,
+            "corner_alpha_max": 1
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.6333,
+            "opaque_fraction": 0.3372,
+            "partial_alpha_fraction": 0.0295,
+            "corner_alpha_max": 1
+          },
+          "reconstruction_mean_abs_difference": 44.022,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        },
+        "immortal_cultivator": {
+          "source": "assets/generated/v3/portraits/layer_tests/c/pass1/immortal_cultivator_triptych.png",
+          "source_size": [
+            2172,
+            724
+          ],
+          "panel_size": [
+            719,
+            720
+          ],
+          "key_rgb": [
+            255,
+            0,
+            212
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.758,
+            "key_pixel_mean_delta": 2.286,
+            "corner_mean_delta": 4.339,
+            "sampled_key_rgb": [
+              248,
+              2,
+              197
+            ],
+            "requested_key_delta": 16.673
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.7432,
+            "key_pixel_mean_delta": 2.194,
+            "corner_mean_delta": 2.903,
+            "sampled_key_rgb": [
+              248,
+              2,
+              198
+            ],
+            "requested_key_delta": 15.78
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.7475,
+            "opaque_fraction": 0.2259,
+            "partial_alpha_fraction": 0.0266,
+            "corner_alpha_max": 0
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.7294,
+            "opaque_fraction": 0.2239,
+            "partial_alpha_fraction": 0.0467,
+            "corner_alpha_max": 0
+          },
+          "reconstruction_mean_abs_difference": 40.898,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        },
+        "mechanist": {
+          "source": "assets/generated/v3/portraits/layer_tests/c/pass1/mechanist_triptych.png",
+          "source_size": [
+            2172,
+            724
+          ],
+          "panel_size": [
+            719,
+            720
+          ],
+          "key_rgb": [
+            255,
+            0,
+            212
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.6959,
+            "key_pixel_mean_delta": 2.137,
+            "corner_mean_delta": 4.507,
+            "sampled_key_rgb": [
+              248,
+              2,
+              185
+            ],
+            "requested_key_delta": 27.964
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.8929,
+            "key_pixel_mean_delta": 1.927,
+            "corner_mean_delta": 5.555,
+            "sampled_key_rgb": [
+              248,
+              2,
+              185
+            ],
+            "requested_key_delta": 27.964
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.6899,
+            "opaque_fraction": 0.2943,
+            "partial_alpha_fraction": 0.0158,
+            "corner_alpha_max": 0
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.8885,
+            "opaque_fraction": 0.0999,
+            "partial_alpha_fraction": 0.0116,
+            "corner_alpha_max": 0
+          },
+          "reconstruction_mean_abs_difference": 48.667,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        },
+        "nielong": {
+          "source": "assets/generated/v3/portraits/layer_tests/c/pass1/nielong_triptych.png",
+          "source_size": [
+            2172,
+            724
+          ],
+          "panel_size": [
+            719,
+            720
+          ],
+          "key_rgb": [
+            255,
+            23,
+            68
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.7059,
+            "key_pixel_mean_delta": 1.821,
+            "corner_mean_delta": 5.748,
+            "sampled_key_rgb": [
+              250,
+              1,
+              42
+            ],
+            "requested_key_delta": 34.424
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.8743,
+            "key_pixel_mean_delta": 1.864,
+            "corner_mean_delta": 5.866,
+            "sampled_key_rgb": [
+              249,
+              1,
+              41
+            ],
+            "requested_key_delta": 35.341
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.7018,
+            "opaque_fraction": 0.285,
+            "partial_alpha_fraction": 0.0133,
+            "corner_alpha_max": 0
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.8715,
+            "opaque_fraction": 0.1157,
+            "partial_alpha_fraction": 0.0128,
+            "corner_alpha_max": 0
+          },
+          "reconstruction_mean_abs_difference": 27.588,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        }
+      },
+      "pass2": {
+        "martial_artist": {
+          "source": "assets/generated/v3/portraits/layer_tests/c/pass2/martial_artist_triptych.png",
+          "source_size": [
+            1774,
+            887
+          ],
+          "panel_size": [
+            586,
+            883
+          ],
+          "key_rgb": [
+            0,
+            255,
+            60
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.6138,
+            "key_pixel_mean_delta": 2.207,
+            "corner_mean_delta": 2.275,
+            "sampled_key_rgb": [
+              6,
+              239,
+              72
+            ],
+            "requested_key_delta": 20.881
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.6462,
+            "key_pixel_mean_delta": 2.492,
+            "corner_mean_delta": 1.851,
+            "sampled_key_rgb": [
+              6,
+              238,
+              72
+            ],
+            "requested_key_delta": 21.656
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.612,
+            "opaque_fraction": 0.3772,
+            "partial_alpha_fraction": 0.0108,
+            "corner_alpha_max": 5
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.6398,
+            "opaque_fraction": 0.3328,
+            "partial_alpha_fraction": 0.0274,
+            "corner_alpha_max": 0
+          },
+          "reconstruction_mean_abs_difference": 44.815,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        },
+        "immortal_cultivator": {
+          "source": "assets/generated/v3/portraits/layer_tests/c/pass2/immortal_cultivator_triptych.png",
+          "source_size": [
+            2172,
+            724
+          ],
+          "panel_size": [
+            719,
+            720
+          ],
+          "key_rgb": [
+            255,
+            0,
+            212
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.7608,
+            "key_pixel_mean_delta": 2.566,
+            "corner_mean_delta": 2.583,
+            "sampled_key_rgb": [
+              242,
+              3,
+              177
+            ],
+            "requested_key_delta": 37.457
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.7484,
+            "key_pixel_mean_delta": 2.569,
+            "corner_mean_delta": 3.643,
+            "sampled_key_rgb": [
+              242,
+              3,
+              177
+            ],
+            "requested_key_delta": 37.457
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.7522,
+            "opaque_fraction": 0.2233,
+            "partial_alpha_fraction": 0.0245,
+            "corner_alpha_max": 21
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.7387,
+            "opaque_fraction": 0.2211,
+            "partial_alpha_fraction": 0.0402,
+            "corner_alpha_max": 0
+          },
+          "reconstruction_mean_abs_difference": 41.055,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        },
+        "mechanist": {
+          "source": "assets/generated/v3/portraits/layer_tests/c/pass2/mechanist_triptych.png",
+          "source_size": [
+            2163,
+            727
+          ],
+          "panel_size": [
+            716,
+            723
+          ],
+          "key_rgb": [
+            255,
+            0,
+            212
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.6959,
+            "key_pixel_mean_delta": 2.73,
+            "corner_mean_delta": 3.435,
+            "sampled_key_rgb": [
+              242,
+              3,
+              182
+            ],
+            "requested_key_delta": 32.833
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.8951,
+            "key_pixel_mean_delta": 2.101,
+            "corner_mean_delta": 3.404,
+            "sampled_key_rgb": [
+              242,
+              3,
+              183
+            ],
+            "requested_key_delta": 31.922
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.6908,
+            "opaque_fraction": 0.2928,
+            "partial_alpha_fraction": 0.0164,
+            "corner_alpha_max": 255
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.8905,
+            "opaque_fraction": 0.0979,
+            "partial_alpha_fraction": 0.0116,
+            "corner_alpha_max": 0
+          },
+          "reconstruction_mean_abs_difference": 46.773,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        },
+        "nielong": {
+          "source": "assets/generated/v3/portraits/layer_tests/c/pass2/nielong_triptych.png",
+          "source_size": [
+            2172,
+            724
+          ],
+          "panel_size": [
+            719,
+            720
+          ],
+          "key_rgb": [
+            255,
+            23,
+            68
+          ],
+          "physical_chroma": {
+            "key_pixel_fraction": 0.7058,
+            "key_pixel_mean_delta": 1.905,
+            "corner_mean_delta": 2.668,
+            "sampled_key_rgb": [
+              242,
+              2,
+              39
+            ],
+            "requested_key_delta": 38.092
+          },
+          "aura_chroma": {
+            "key_pixel_fraction": 0.8755,
+            "key_pixel_mean_delta": 1.415,
+            "corner_mean_delta": 2.391,
+            "sampled_key_rgb": [
+              242,
+              2,
+              40
+            ],
+            "requested_key_delta": 37.336
+          },
+          "physical_alpha": {
+            "transparent_fraction": 0.7019,
+            "opaque_fraction": 0.2835,
+            "partial_alpha_fraction": 0.0146,
+            "corner_alpha_max": 255
+          },
+          "aura_alpha": {
+            "transparent_fraction": 0.8723,
+            "opaque_fraction": 0.1147,
+            "partial_alpha_fraction": 0.0131,
+            "corner_alpha_max": 0
+          },
+          "reconstruction_mean_abs_difference": 26.728,
+          "pixel_registration_pass": false,
+          "chroma_technical_pass": true
+        }
+      }
+    }
+  },
+  "summary": {
+    "triptych_count": 16,
+    "chroma_technical_pass_count": 16,
+    "pixel_registration_pass_count": 0,
+    "reconstruction_difference_min": 19.094,
+    "reconstruction_difference_max": 48.667
+  }
+}
