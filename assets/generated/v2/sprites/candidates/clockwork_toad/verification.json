@@ -1,0 +1,31 @@
+{
+  "subject": "clockwork_toad",
+  "source": "assets/generated/v2/sprites/source_boards/clockwork_toad.png",
+  "candidates": {
+    "a": {
+      "frame_count": 12,
+      "max_centroid_jump": 0.8898310006644701,
+      "area_ratio": 1.0022513746373989,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 92
+    },
+    "b": {
+      "frame_count": 12,
+      "max_centroid_jump": 0.8504854653789878,
+      "area_ratio": 1.0024361038853793,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 122
+    },
+    "c": {
+      "frame_count": 12,
+      "max_centroid_jump": 0.7847272368895036,
+      "area_ratio": 1.0046560007925107,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 46
+    }
+  },
+  "ok": true
+}

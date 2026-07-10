@@ -1,0 +1,31 @@
+{
+  "subject": "runaway_lingzhi",
+  "source": "assets/generated/v2/sprites/source_boards/runaway_lingzhi.png",
+  "candidates": {
+    "a": {
+      "frame_count": 12,
+      "max_centroid_jump": 1.7053694503378583,
+      "area_ratio": 1.0095727293952836,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 54
+    },
+    "b": {
+      "frame_count": 12,
+      "max_centroid_jump": 1.8073123120594226,
+      "area_ratio": 1.009137695620208,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 10
+    },
+    "c": {
+      "frame_count": 12,
+      "max_centroid_jump": 1.774432274403892,
+      "area_ratio": 1.0093933229627856,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 31
+    }
+  },
+  "ok": true
+}

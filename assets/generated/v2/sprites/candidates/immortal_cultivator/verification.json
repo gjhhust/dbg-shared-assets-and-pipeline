@@ -1,0 +1,33 @@
+{
+  "subject": "immortal_cultivator",
+  "source": "assets/generated/v2/sprites/source_boards/immortal_cultivator.png",
+  "candidates": {
+    "a": {
+      "frame_count": 12,
+      "max_centroid_jump": 1.4222560441464545,
+      "area_ratio": 1.0111740761433474,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 26,
+      "replacement_source": "assets/generated/v2/sprites/source_boards/immortal_cultivator_replacements.png"
+    },
+    "b": {
+      "frame_count": 12,
+      "max_centroid_jump": 1.4809128832140703,
+      "area_ratio": 1.0106706408345754,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 5
+    },
+    "c": {
+      "frame_count": 12,
+      "max_centroid_jump": 1.6059464931774814,
+      "area_ratio": 1.0121686223381139,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 70,
+      "replacement_source": "assets/generated/v2/sprites/source_boards/immortal_cultivator_replacements.png"
+    }
+  },
+  "ok": true
+}

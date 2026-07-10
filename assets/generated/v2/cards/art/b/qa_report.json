@@ -1,0 +1,177 @@
+{
+  "system": "b",
+  "source": "assets/generated/v2/cards/source_boards/system_b_lingshou_qian.png",
+  "items": [
+    {
+      "class": "martial_artist",
+      "art_id": "giant_fist",
+      "title": "巨拳冲击",
+      "path": "assets/generated/v2/cards/art/b/martial_artist/giant_fist.png",
+      "metrics": {
+        "mean_luminance": 0.6509,
+        "medium_bright_fraction": 0.6994,
+        "dark_fraction": 0.1175,
+        "mean_saturation": 0.5416,
+        "edge_density": 0.08,
+        "ok": true
+      }
+    },
+    {
+      "class": "martial_artist",
+      "art_id": "guard_arms",
+      "title": "交叉护臂",
+      "path": "assets/generated/v2/cards/art/b/martial_artist/guard_arms.png",
+      "metrics": {
+        "mean_luminance": 0.7927,
+        "medium_bright_fraction": 0.8703,
+        "dark_fraction": 0.0689,
+        "mean_saturation": 0.3009,
+        "edge_density": 0.0573,
+        "ok": true
+      },
+      "replacement_source": "system_b_replacements_v1.png"
+    },
+    {
+      "class": "martial_artist",
+      "art_id": "qi_fist",
+      "title": "气血拳印",
+      "path": "assets/generated/v2/cards/art/b/martial_artist/qi_fist.png",
+      "metrics": {
+        "mean_luminance": 0.6544,
+        "medium_bright_fraction": 0.7706,
+        "dark_fraction": 0.1474,
+        "mean_saturation": 0.5494,
+        "edge_density": 0.0824,
+        "ok": true
+      }
+    },
+    {
+      "class": "immortal_cultivator",
+      "art_id": "flying_swords",
+      "title": "三剑齐发",
+      "path": "assets/generated/v2/cards/art/b/immortal_cultivator/flying_swords.png",
+      "metrics": {
+        "mean_luminance": 0.7918,
+        "medium_bright_fraction": 0.9281,
+        "dark_fraction": 0.0369,
+        "mean_saturation": 0.2921,
+        "edge_density": 0.0855,
+        "ok": true
+      }
+    },
+    {
+      "class": "immortal_cultivator",
+      "art_id": "talisman_shield",
+      "title": "玉符护罩",
+      "path": "assets/generated/v2/cards/art/b/immortal_cultivator/talisman_shield.png",
+      "metrics": {
+        "mean_luminance": 0.7722,
+        "medium_bright_fraction": 0.8832,
+        "dark_fraction": 0.0682,
+        "mean_saturation": 0.3146,
+        "edge_density": 0.075,
+        "ok": true
+      }
+    },
+    {
+      "class": "immortal_cultivator",
+      "art_id": "treasure_swords",
+      "title": "法宝剑光",
+      "path": "assets/generated/v2/cards/art/b/immortal_cultivator/treasure_swords.png",
+      "metrics": {
+        "mean_luminance": 0.7323,
+        "medium_bright_fraction": 0.8564,
+        "dark_fraction": 0.0897,
+        "mean_saturation": 0.3717,
+        "edge_density": 0.0907,
+        "ok": true
+      }
+    },
+    {
+      "class": "mechanist",
+      "art_id": "arm_cannon",
+      "title": "机械臂炮",
+      "path": "assets/generated/v2/cards/art/b/mechanist/arm_cannon.png",
+      "metrics": {
+        "mean_luminance": 0.6508,
+        "medium_bright_fraction": 0.7842,
+        "dark_fraction": 0.1418,
+        "mean_saturation": 0.5347,
+        "edge_density": 0.0894,
+        "ok": true
+      }
+    },
+    {
+      "class": "mechanist",
+      "art_id": "brass_shield",
+      "title": "铜壳挡板",
+      "path": "assets/generated/v2/cards/art/b/mechanist/brass_shield.png",
+      "metrics": {
+        "mean_luminance": 0.7051,
+        "medium_bright_fraction": 0.8554,
+        "dark_fraction": 0.08,
+        "mean_saturation": 0.438,
+        "edge_density": 0.0906,
+        "ok": true
+      }
+    },
+    {
+      "class": "mechanist",
+      "art_id": "clockwork_beast",
+      "title": "玉芯机关兽",
+      "path": "assets/generated/v2/cards/art/b/mechanist/clockwork_beast.png",
+      "metrics": {
+        "mean_luminance": 0.7139,
+        "medium_bright_fraction": 0.8548,
+        "dark_fraction": 0.0877,
+        "mean_saturation": 0.435,
+        "edge_density": 0.0925,
+        "ok": true
+      },
+      "replacement_source": "system_b_replacements_v1.png"
+    },
+    {
+      "class": "nielong",
+      "art_id": "cold_claw",
+      "title": "寒焰龙爪",
+      "path": "assets/generated/v2/cards/art/b/nielong/cold_claw.png",
+      "metrics": {
+        "mean_luminance": 0.7063,
+        "medium_bright_fraction": 0.8579,
+        "dark_fraction": 0.0454,
+        "mean_saturation": 0.2987,
+        "edge_density": 0.086,
+        "ok": true
+      }
+    },
+    {
+      "class": "nielong",
+      "art_id": "tail_guard",
+      "title": "盘尾护体",
+      "path": "assets/generated/v2/cards/art/b/nielong/tail_guard.png",
+      "metrics": {
+        "mean_luminance": 0.7218,
+        "medium_bright_fraction": 0.8339,
+        "dark_fraction": 0.0192,
+        "mean_saturation": 0.3597,
+        "edge_density": 0.0796,
+        "ok": true
+      }
+    },
+    {
+      "class": "nielong",
+      "art_id": "blessing_flip",
+      "title": "赐福逆转",
+      "path": "assets/generated/v2/cards/art/b/nielong/blessing_flip.png",
+      "metrics": {
+        "mean_luminance": 0.708,
+        "medium_bright_fraction": 0.795,
+        "dark_fraction": 0.0297,
+        "mean_saturation": 0.3452,
+        "edge_density": 0.0911,
+        "ok": true
+      }
+    }
+  ],
+  "ok": true
+}

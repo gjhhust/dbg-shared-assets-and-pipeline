@@ -1,0 +1,31 @@
+{
+  "subject": "martial_artist",
+  "source": "assets/generated/v2/sprites/source_boards/martial_artist.png",
+  "candidates": {
+    "a": {
+      "frame_count": 12,
+      "max_centroid_jump": 0.7232408773235444,
+      "area_ratio": 1.0171785743852968,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 4
+    },
+    "b": {
+      "frame_count": 12,
+      "max_centroid_jump": 0.7453109559220615,
+      "area_ratio": 1.0175639557082856,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 0
+    },
+    "c": {
+      "frame_count": 12,
+      "max_centroid_jump": 0.7285394189421192,
+      "area_ratio": 1.0162281034352014,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 0
+    }
+  },
+  "ok": true
+}

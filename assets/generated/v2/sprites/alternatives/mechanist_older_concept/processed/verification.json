@@ -1,0 +1,31 @@
+{
+  "subject": "mechanist",
+  "source": "assets/generated/v2/sprites/source_boards/mechanist.png",
+  "candidates": {
+    "a": {
+      "frame_count": 12,
+      "max_centroid_jump": 0.6869066118572746,
+      "area_ratio": 1.005428410127242,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 16
+    },
+    "b": {
+      "frame_count": 12,
+      "max_centroid_jump": 0.6853241223541249,
+      "area_ratio": 1.0065482640033918,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 31
+    },
+    "c": {
+      "frame_count": 12,
+      "max_centroid_jump": 0.776356787714407,
+      "area_ratio": 1.004816568997351,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 3
+    }
+  },
+  "ok": true
+}

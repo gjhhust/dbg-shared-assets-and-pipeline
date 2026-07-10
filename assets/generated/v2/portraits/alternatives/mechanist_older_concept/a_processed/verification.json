@@ -1,0 +1,18 @@
+{
+  "estimated_background_rgb": [
+    252.0,
+    242.0,
+    222.0
+  ],
+  "edge_background_std": 0.596,
+  "visible_fraction": 0.3201,
+  "component_count": 22,
+  "tiny_component_count": 21,
+  "detached_component_share": 0.0011,
+  "largest_component_share": 0.9989,
+  "max_border_alpha": 0,
+  "ok": true,
+  "subject": "mechanist",
+  "candidate": "a",
+  "source": "assets/generated/v2/portraits/source/mechanist_a.png"
+}

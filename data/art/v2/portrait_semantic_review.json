@@ -1,0 +1,20 @@
+{
+  "review_version": "v2-manual-semantic-pass",
+  "criteria": [
+    "同职业三候选保持固定身份锚点",
+    "头、手、脚、尾、武器和连接关系无明显结构错误",
+    "四边完整且无无意义漂浮碎片",
+    "256像素高预览仍能识别职业和候选差异",
+    "A/B/C分别体现稳定、夸张动作、世界观异常点"
+  ],
+  "subjects": {
+    "martial_artist": {"a": "pass", "b": "pass", "c": "pass", "note": "粗脖巨肩身份一致；标准、巨拳透视、钟形机关拳套"},
+    "immortal_cultivator": {"a": "pass", "b": "pass", "c": "pass", "note": "银白发与三把飞剑一致；标准、袖形动作、玉环装置"},
+    "mechanist": {"a": "pass", "b": "pass", "c": "pass", "note": "22岁左右癫狂青年身份一致；标准、巨型背包、连接式辅助机"},
+    "nielong": {"a": "pass", "b": "pass", "c": "pass", "note": "非人龙形和连续封印链一致；冷静算计、挣扎试探、腐蚀封印"}
+  },
+  "previous_directions_preserved": [
+    "mechanist_older_concept",
+    "nielong_without_chains"
+  ]
+}

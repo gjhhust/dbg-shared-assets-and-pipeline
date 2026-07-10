@@ -1,0 +1,20 @@
+{
+  "review_version": "v2-manual-semantic-pass",
+  "criteria": [
+    "单一完整对象，四边未截断",
+    "职业或物种剪影在96像素可识别",
+    "肢体和关键附属物数量符合设定",
+    "无文字、无背景残片、无无意义漂浮件",
+    "候选A/B/C分别体现稳定、夸张、明快怪诞"
+  ],
+  "subjects": {
+    "martial_artist": {"a": "pass", "b": "pass", "c": "pass", "note": "巨拳与钟形机关拳套区分清晰"},
+    "immortal_cultivator": {"a": "pass", "b": "pass", "c": "pass", "note": "A/C已返工为银白发且各有三把完整飞剑"},
+    "mechanist": {"a": "pass", "b": "pass", "c": "pass", "note": "青年、黑发白挑染、单片镜、单机械臂与单背包身份一致，C仅增加一只连接式辅助机"},
+    "nielong": {"a": "pass", "b": "pass", "c": "pass", "note": "完整非人龙形与连续封印锁链一致，A算计、B挣扎、C腐蚀封印"},
+    "herb_mole": {"a": "pass", "b": "pass", "c": "pass", "note": "工具、巨爪和发芽种子包区分清晰"},
+    "clockwork_toad": {"a": "pass", "b": "pass", "c": "pass", "note": "四足、单炉心，无武器化轮廓"},
+    "runaway_lingzhi": {"a": "pass", "b": "pass", "c": "pass", "note": "伞盖轮廓稳定，炼药阀未转向恐怖"},
+    "star_shell_beetle": {"a": "pass", "b": "pass", "c": "pass", "note": "星裂壳、吸能口、轨道环均可读"}
+  }
+}

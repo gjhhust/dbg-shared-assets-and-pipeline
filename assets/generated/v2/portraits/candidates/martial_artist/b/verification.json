@@ -1,0 +1,17 @@
+{
+  "estimated_background_rgb": [
+    250.0,
+    240.0,
+    222.0
+  ],
+  "edge_background_std": 0.59,
+  "visible_fraction": 0.3457,
+  "component_count": 1,
+  "tiny_component_count": 0,
+  "largest_component_share": 1.0,
+  "max_border_alpha": 0,
+  "ok": true,
+  "subject": "martial_artist",
+  "candidate": "b",
+  "source": "assets/generated/v2/portraits/source/martial_artist_b.png"
+}

@@ -1,0 +1,31 @@
+{
+  "subject": "nielong",
+  "source": "assets/generated/v2/sprites/source_boards/nielong.png",
+  "candidates": {
+    "a": {
+      "frame_count": 12,
+      "max_centroid_jump": 0.9064126328168195,
+      "area_ratio": 1.0062046970136271,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 51
+    },
+    "b": {
+      "frame_count": 12,
+      "max_centroid_jump": 0.7480046546212719,
+      "area_ratio": 1.0101336373424536,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 81
+    },
+    "c": {
+      "frame_count": 12,
+      "max_centroid_jump": 0.769814759825009,
+      "area_ratio": 1.0072143857004414,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 60
+    }
+  },
+  "ok": true
+}

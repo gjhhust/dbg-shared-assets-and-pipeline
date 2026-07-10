@@ -1,0 +1,31 @@
+{
+  "subject": "herb_mole",
+  "source": "assets/generated/v2/sprites/source_boards/herb_mole.png",
+  "candidates": {
+    "a": {
+      "frame_count": 12,
+      "max_centroid_jump": 1.652022770878712,
+      "area_ratio": 1.010542259921236,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 44
+    },
+    "b": {
+      "frame_count": 12,
+      "max_centroid_jump": 1.6913218175792353,
+      "area_ratio": 1.0107006082451002,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 262
+    },
+    "c": {
+      "frame_count": 12,
+      "max_centroid_jump": 1.6949390264941075,
+      "area_ratio": 1.0090806512277686,
+      "max_border_alpha": 0,
+      "ok": true,
+      "removed_tiny_pixels": 90
+    }
+  },
+  "ok": true
+}

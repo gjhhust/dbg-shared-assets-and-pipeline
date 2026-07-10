@@ -1,0 +1,17 @@
+{
+  "estimated_background_rgb": [
+    249.0,
+    237.0,
+    217.0
+  ],
+  "edge_background_std": 0.632,
+  "visible_fraction": 0.4024,
+  "component_count": 3,
+  "tiny_component_count": 1,
+  "largest_component_share": 0.9704,
+  "max_border_alpha": 0,
+  "ok": true,
+  "subject": "immortal_cultivator",
+  "candidate": "b",
+  "source": "assets/generated/v2/portraits/source/immortal_cultivator_b.png"
+}

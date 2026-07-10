@@ -1,0 +1,74 @@
+{
+  "candidate_count": 3,
+  "candidate_axes": {
+    "a": "稳定清晰：最少装饰、标准战斗姿态、优先小尺寸识别",
+    "b": "夸张剪影：放大一个职业或怪物标志，动作轮廓更强",
+    "c": "明快怪诞：加入一个轻量科技或生物反常点，但保持可爱和非恐怖"
+  },
+  "subjects": [
+    {
+      "id": "martial_artist",
+      "name": "武道家",
+      "kind": "hero",
+      "palette": ["#B9472F", "#E19A3A", "#59372A", "#F1D6A2"],
+      "silhouette": "粗脖、巨肩、巨大缠布拳臂、低重心",
+      "motion": "grounded_breath"
+    },
+    {
+      "id": "immortal_cultivator",
+      "name": "修仙者",
+      "kind": "hero",
+      "palette": ["#59B9B0", "#DCECD8", "#375D78", "#E7C768"],
+      "silhouette": "瘦高悬浮、大袖、冷眼、三把短飞剑",
+      "motion": "float_breath"
+    },
+    {
+      "id": "mechanist",
+      "name": "机械师",
+      "kind": "hero",
+      "palette": ["#B47B3B", "#30484B", "#48C2BD", "#D6B55B"],
+      "silhouette": "瘦长青年、前倾弹簧姿态、乱黑发白挑染、青玉单片镜、单机关臂、巨大非对称背包",
+      "motion": "machine_pulse"
+    },
+    {
+      "id": "nielong",
+      "name": "孽龙",
+      "kind": "hero",
+      "palette": ["#385C75", "#665493", "#58A98D", "#D1A955"],
+      "silhouette": "完整非人龙形、长颈盘尾、双爪、颈身尾部贯穿封印锁链、冷眼算计与挣扎张力",
+      "motion": "coiled_breath"
+    },
+    {
+      "id": "herb_mole",
+      "name": "灵田鼹鼠",
+      "kind": "monster",
+      "palette": ["#B98245", "#789451", "#E9D48E", "#5C4534"],
+      "silhouette": "圆滚鼹鼠、叶片斗笠、短木锄、种子袋",
+      "motion": "soft_bounce"
+    },
+    {
+      "id": "clockwork_toad",
+      "name": "铜壳机关蟾",
+      "kind": "monster",
+      "palette": ["#B9853D", "#3D6666", "#55C8B9", "#E3C15A"],
+      "silhouette": "扁宽蟾形、铜壳、单个青色炉心、短机械腿",
+      "motion": "machine_pulse"
+    },
+    {
+      "id": "runaway_lingzhi",
+      "name": "走火灵芝",
+      "kind": "monster",
+      "palette": ["#D65B43", "#F0D6A0", "#7DA05C", "#5A4230"],
+      "silhouette": "大灵芝伞盖、小短腿、蒸汽耳朵、歪斜笑脸",
+      "motion": "soft_bounce"
+    },
+    {
+      "id": "star_shell_beetle",
+      "name": "星壳吞灵兽",
+      "kind": "monster",
+      "palette": ["#477E88", "#6C5E9B", "#D8D6B2", "#E1B957"],
+      "silhouette": "圆壳甲虫、星形裂缝、短触角、玉色吸能口",
+      "motion": "soft_bounce"
+    }
+  ]
+}

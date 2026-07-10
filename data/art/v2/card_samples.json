@@ -1,0 +1,27 @@
+{
+  "classes": {
+    "martial_artist": {"name": "武道家", "dark": "#632824", "mid": "#B94632", "light": "#F2C36D", "ink": "#3A211A"},
+    "immortal_cultivator": {"name": "修仙者", "dark": "#205B55", "mid": "#4CA889", "light": "#BDE8C9", "ink": "#163A35"},
+    "mechanist": {"name": "机械师", "dark": "#245D61", "mid": "#3BA4A0", "light": "#D3B15D", "ink": "#183B3D"},
+    "nielong": {"name": "孽龙", "dark": "#343F78", "mid": "#5D72BA", "light": "#B5C9F3", "ink": "#20284F"}
+  },
+  "rarities": {
+    "common": {"name": "凡品", "color": "#F3E9D1"},
+    "rare": {"name": "灵品", "color": "#58A9D8"},
+    "legendary": {"name": "仙品", "color": "#E0AE3A"}
+  },
+  "cards": [
+    {"class": "martial_artist", "art_id": "giant_fist", "title": "巨拳冲击", "cost": 2, "rarity": "common", "type": "攻击", "rule": "造成 18 点伤害。"},
+    {"class": "martial_artist", "art_id": "guard_arms", "title": "横臂架势", "cost": 2, "rarity": "rare", "type": "架势", "rule": "获得 14 点格挡；下张拳法少耗 1。"},
+    {"class": "martial_artist", "art_id": "qi_fist", "title": "焚血拳印", "cost": 3, "rarity": "legendary", "type": "绝技", "rule": "消耗气血，使本回合拳法伤害翻倍。"},
+    {"class": "immortal_cultivator", "art_id": "flying_swords", "title": "三剑齐发", "cost": 1, "rarity": "common", "type": "攻击", "rule": "生成 3 张零费飞剑。"},
+    {"class": "immortal_cultivator", "art_id": "talisman_shield", "title": "玉符护身", "cost": 2, "rarity": "rare", "type": "法术", "rule": "获得 12 点格挡；保留 1 张飞剑。"},
+    {"class": "immortal_cultivator", "art_id": "treasure_swords", "title": "万剑法宝", "cost": 4, "rarity": "legendary", "type": "法宝", "rule": "每回合首次打出高费牌时生成剑光。"},
+    {"class": "mechanist", "art_id": "arm_cannon", "title": "臂炮点射", "cost": 1, "rarity": "common", "type": "指令", "rule": "机关造成 8 点伤害。"},
+    {"class": "mechanist", "art_id": "brass_shield", "title": "铜壳展开", "cost": 2, "rarity": "rare", "type": "部署", "rule": "机关获得 10 点护甲与嘲讽。"},
+    {"class": "mechanist", "art_id": "clockwork_beast", "title": "玉芯过载", "cost": 3, "rarity": "legendary", "type": "核心", "rule": "本回合机关触发两次固定行动。"},
+    {"class": "nielong", "art_id": "cold_claw", "title": "寒焰龙爪", "cost": 1, "rarity": "common", "type": "攻击", "rule": "造成 7 点伤害并施加 1 层寒蚀。"},
+    {"class": "nielong", "art_id": "tail_guard", "title": "盘尾护体", "cost": 2, "rarity": "rare", "type": "龙相", "rule": "获得 13 点格挡；延长 1 个赐福。"},
+    {"class": "nielong", "art_id": "blessing_flip", "title": "福祸逆鳞", "cost": 3, "rarity": "legendary", "type": "逆转", "rule": "将敌人的赐福翻转为等层龙蚀。"}
+  ]
+}

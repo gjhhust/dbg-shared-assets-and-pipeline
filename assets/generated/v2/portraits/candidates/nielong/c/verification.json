@@ -1,0 +1,18 @@
+{
+  "estimated_background_rgb": [
+    250.0,
+    237.0,
+    216.0
+  ],
+  "edge_background_std": 0.801,
+  "visible_fraction": 0.3123,
+  "component_count": 2,
+  "tiny_component_count": 1,
+  "detached_component_share": 0.0,
+  "largest_component_share": 1.0,
+  "max_border_alpha": 0,
+  "ok": true,
+  "subject": "nielong",
+  "candidate": "c",
+  "source": "assets/generated/v2/portraits/source/nielong_c.png"
+}
