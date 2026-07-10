@@ -37,6 +37,8 @@ Limitation:
 
 ## Human Review Entry Points
 
+- GitHub Pages gallery: `https://gjhhust.github.io/dbg-art-prototype-assets/`
+- GitHub repository: `https://github.com/gjhhust/dbg-art-prototype-assets`
 - Local gallery: `docs/art/gallery_v1.html`
 - Q animation preview: `assets/generated/characters/spritesheet_rows_v2/four_classes_idle_preview_v2.gif`
 - Card preview board: `assets/generated/cards/rendered_v2/sample_deck_board_v2.png`

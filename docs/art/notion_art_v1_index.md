@@ -13,16 +13,26 @@ Status: collaboration entry index for the current AI-art prototype.
 | Prompt index | https://app.notion.com/p/398de1754ec281688c6ff77b0c790917 | `prompts/art/` |
 | Reproduction process | https://app.notion.com/p/398de1754ec281a39720f5488d3264cb | `docs/art/ai_art_pipeline_v1_summary.md` |
 
+## Public Preview Links
+
+| Purpose | URL |
+| --- | --- |
+| GitHub repository | https://github.com/gjhhust/dbg-art-prototype-assets |
+| GitHub Pages gallery | https://gjhhust.github.io/dbg-art-prototype-assets/ |
+| Q idle overview GIF | https://raw.githubusercontent.com/gjhhust/dbg-art-prototype-assets/main/assets/generated/characters/spritesheet_rows_v2/four_classes_idle_preview_v2.gif |
+| Card board v2 | https://raw.githubusercontent.com/gjhhust/dbg-art-prototype-assets/main/assets/generated/cards/rendered_v2/sample_deck_board_v2.png |
+| Key art board | https://raw.githubusercontent.com/gjhhust/dbg-art-prototype-assets/main/assets/generated/characters/style_exploration/four_classes_style_exploration_v5_saturated_dragon_mechanist.png |
+
 ## Embedded Preview
 
-The Notion low-resolution gallery attachment is:
+The old Notion low-resolution HTML attachment is:
 
 ```text
 file-upload://398de175-4ec2-8156-8795-00b215fa533c
 ```
 
-It is only a Notion preview. The authoritative gallery remains:
+It is only a fallback. The authoritative public gallery is:
 
 ```text
-docs/art/gallery_v1.html
+https://gjhhust.github.io/dbg-art-prototype-assets/
 ```
