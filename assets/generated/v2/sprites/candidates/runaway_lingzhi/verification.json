@@ -4,24 +4,24 @@
   "candidates": {
     "a": {
       "frame_count": 12,
-      "max_centroid_jump": 1.7053694503378583,
-      "area_ratio": 1.0095727293952836,
+      "max_centroid_jump": 1.6613319161667788,
+      "area_ratio": 1.017732779305905,
       "max_border_alpha": 0,
       "ok": true,
       "removed_tiny_pixels": 54
     },
     "b": {
       "frame_count": 12,
-      "max_centroid_jump": 1.8073123120594226,
-      "area_ratio": 1.009137695620208,
+      "max_centroid_jump": 1.69863794684625,
+      "area_ratio": 1.0263199703436954,
       "max_border_alpha": 0,
       "ok": true,
       "removed_tiny_pixels": 10
     },
     "c": {
       "frame_count": 12,
-      "max_centroid_jump": 1.774432274403892,
-      "area_ratio": 1.0093933229627856,
+      "max_centroid_jump": 1.5875455952096154,
+      "area_ratio": 1.0256271104679209,
       "max_border_alpha": 0,
       "ok": true,
       "removed_tiny_pixels": 31

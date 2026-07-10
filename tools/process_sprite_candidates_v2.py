@@ -170,9 +170,11 @@ def make_frames(base: Image.Image, motion: str, count: int = 12) -> list[Image.I
             sy = 1.0 - 0.005 * breath
             glow = (1.0 + breath) / 2.0
         elif motion == "soft_bounce":
-            sy = 1.0 + 0.008 * breath
-            sx = 1.0 - 0.004 * breath
-            lift = -round(1.5 * (1.0 - math.cos(phase)) / 2.0)
+            # Keep all 12 phase pairs visually unique after GIF quantization.
+            # The sine/cosine pair also avoids the old two-frame bobbing feel.
+            sy = 1.0 + 0.016 * breath
+            sx = 1.0 - 0.008 * breath
+            lift = -round(3.0 * (1.0 - math.cos(phase)) / 2.0)
         frame = transform_anchored(base, sx, sy, 0, lift)
         frames.append(pulse_cyan(frame, glow))
     return frames

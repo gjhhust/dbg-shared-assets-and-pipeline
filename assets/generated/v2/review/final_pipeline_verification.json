@@ -1,0 +1,19 @@
+{
+  "expected": {
+    "portrait_candidates": 12,
+    "sprite_candidates": 24,
+    "sprite_frames": 288,
+    "card_systems": 3,
+    "cards_per_system": 12
+  },
+  "actual": {
+    "portrait_candidates": 12,
+    "sprite_candidates": 24,
+    "sprite_frames": 288,
+    "card_systems": 3,
+    "cards_total": 36,
+    "images_verified": 563
+  },
+  "failures": [],
+  "ok": true
+}
