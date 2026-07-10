@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dbg_art_battle_idle_preview"]
+
+[ext_resource type="Script" path="res://scripts/battle_idle_preview.gd" id="1"]
+
+[node name="BattleIdlePreview" type="Node2D"]
+script = ExtResource("1")

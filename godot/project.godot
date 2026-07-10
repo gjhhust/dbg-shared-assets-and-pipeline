@@ -1,0 +1,13 @@
+; Engine configuration file.
+; Open this folder with Godot 4.x.
+
+config_version=5
+
+[application]
+config/name="DBG Art Pipeline Prototype"
+run/main_scene="res://scenes/battle_idle_preview.tscn"
+config/features=PackedStringArray("4.3")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720

@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>美术v1.0资产画廊</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #17130f;
+      --panel: #241d15;
+      --panel-2: #2f261b;
+      --line: #654c31;
+      --text: #f0e2c7;
+      --muted: #c2ad8b;
+      --accent: #87cdbf;
+      --gold: #ca9635;
+      --red: #9b4029;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; background: var(--bg); color: var(--text); }
+    a { color: inherit; }
+    header { padding: 34px clamp(18px, 5vw, 64px) 22px; border-bottom: 1px solid var(--line); background: linear-gradient(180deg, #261c12 0%, #17130f 100%); }
+    .eyebrow { color: var(--accent); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { margin: 8px 0 10px; font-size: clamp(28px, 4vw, 48px); line-height: 1.08; }
+    .lead { max-width: 920px; color: var(--muted); font-size: 16px; line-height: 1.7; }
+    .status { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    .status span { border: 1px solid var(--line); background: rgba(135, 205, 191, .08); color: #d9f0e9; padding: 8px 10px; border-radius: 6px; font-size: 13px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    nav a { color: var(--text); text-decoration: none; border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; background: #211a13; }
+    main { padding: 28px clamp(14px, 4vw, 48px) 60px; }
+    section { margin: 0 0 38px; }
+    h2 { margin: 0 0 16px; font-size: 24px; }
+    h3 { margin: 0; font-size: 17px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .asset-card { border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 14px; min-width: 0; }
+    .asset-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+    .asset-head span { color: #17130f; background: var(--accent); border-radius: 999px; padding: 4px 8px; font-size: 12px; }
+    .asset-media { display: block; background: #e7dcc7; border-radius: 6px; border: 1px solid #0f0c09; overflow: hidden; min-height: 120px; }
+    img { display: block; width: 100%; max-height: 680px; object-fit: contain; }
+    .asset-card p { color: var(--muted); line-height: 1.55; min-height: 48px; margin: 10px 0; }
+    code { display: block; color: #a9d9ce; word-break: break-all; white-space: normal; font-size: 12px; line-height: 1.45; }
+    .class-block { border: 1px solid var(--line); border-radius: 8px; padding: 14px; background: var(--panel); margin-bottom: 18px; }
+    .class-block h3 { margin-bottom: 12px; color: #f5d8a0; }
+    .card-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+    .card-sample { margin: 0; background: var(--panel-2); border: 1px solid #4d3c29; border-radius: 7px; padding: 10px; }
+    .card-sample img { max-height: 420px; }
+    figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; text-align: center; }
+    .note { border-left: 4px solid var(--gold); background: #221b13; padding: 14px 16px; color: var(--muted); line-height: 1.7; }
+    footer { color: var(--muted); border-top: 1px solid var(--line); padding: 22px clamp(18px, 5vw, 64px); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">DBG Art Prototype · v1.0</div>
+    <h1>预制主角速成班 DBG 美术资源画廊</h1>
+    <p class="lead">公开预览页，用来给 Notion、QQ 和 GitHub 协作共用。当前资产是 MVP 原型用，不是最终美术定稿；目标是验证风格、卡牌分层、Q版待机和 Godot 导入链路。</p>
+    <div class="status">
+      <span>Q版GIF：验证通过</span>
+      <span>卡牌v2：职业暗色底</span>
+      <span>Godot 4：资源路径已建</span>
+      <span>Notion：评论收口</span>
+    </div>
+    <nav>
+      <a href="#highlights">关键预览</a>
+      <a href="#cards">16张样例卡</a>
+      <a href="#sprites">单职业GIF</a>
+      <a href="#docs">文档与验证</a>
+    </nav>
+  </header>
+  <main>
+    <section id="highlights">
+      <h2>关键预览</h2>
+      <div class="grid">
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>职业立绘总览</h3>
+        <span>Key Art</span>
+      </div>
+      <a class="asset-media" href="../../assets/generated/characters/style_exploration/four_classes_style_exploration_v5_saturated_dragon_mechanist.png" target="_blank" rel="noreferrer">
+        <img src="../../assets/generated/characters/style_exploration/four_classes_style_exploration_v5_saturated_dragon_mechanist.png" alt="职业立绘总览" loading="lazy">
+      </a>
+      <p>当前四职业主视觉方向：粗轮廓、苍莽国风、夸张职业剪影。</p>
+      <code>assets/generated/characters/style_exploration/four_classes_style_exploration_v5_saturated_dragon_mechanist.png</code>
+    </article>
+    
+
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>Q版待机总览 v2</h3>
+        <span>Animation</span>
+      </div>
+      <a class="asset-media" href="../../assets/generated/characters/spritesheet_rows_v2/four_classes_idle_preview_v2.gif" target="_blank" rel="noreferrer">
+        <img src="../../assets/generated/characters/spritesheet_rows_v2/four_classes_idle_preview_v2.gif" alt="Q版待机总览 v2" loading="lazy">
+      </a>
+      <p>由单职业横向帧生成，已通过重心跳动和碎片检查。</p>
+      <code>assets/generated/characters/spritesheet_rows_v2/four_classes_idle_preview_v2.gif</code>
+    </article>
+    
+
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>卡牌模板 v2</h3>
+        <span>Cards</span>
+      </div>
+      <a class="asset-media" href="../../assets/generated/cards/rendered_v2/sample_deck_board_v2.png" target="_blank" rel="noreferrer">
+        <img src="../../assets/generated/cards/rendered_v2/sample_deck_board_v2.png" alt="卡牌模板 v2" loading="lazy">
+      </a>
+      <p>职业暗色底 + 稀有度边框 + AI卡图窗口 + 代码文本区。</p>
+      <code>assets/generated/cards/rendered_v2/sample_deck_board_v2.png</code>
+    </article>
+    
+
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>卡图窗口 Sheet</h3>
+        <span>Card Art</span>
+      </div>
+      <a class="asset-media" href="../../assets/generated/cards/art_sheets/card_art_windows_4x4_v1.png" target="_blank" rel="noreferrer">
+        <img src="../../assets/generated/cards/art_sheets/card_art_windows_4x4_v1.png" alt="卡图窗口 Sheet" loading="lazy">
+      </a>
+      <p>后续生产建议只让AI生成卡图窗口，整卡由脚本/Godot组装。</p>
+      <code>assets/generated/cards/art_sheets/card_art_windows_4x4_v1.png</code>
+    </article>
+    </div>
+    </section>
+
+    <section>
+      <h2>职业立绘裁切</h2>
+      <div class="grid">
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>武道家立绘</h3>
+        
+      </div>
+      <a class="asset-media" href="../../assets/generated/characters/key_art/martial_artist_key_art_v1.png" target="_blank" rel="noreferrer">
+        <img src="../../assets/generated/characters/key_art/martial_artist_key_art_v1.png" alt="武道家立绘" loading="lazy">
+      </a>
+      <p>职业立绘裁切，可用于职业选择或概念说明。</p>
+      <code>assets/generated/characters/key_art/martial_artist_key_art_v1.png</code>
+    </article>
+    
+
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>修仙者立绘</h3>
+        
+      </div>
+      <a class="asset-media" href="../../assets/generated/characters/key_art/immortal_cultivator_key_art_v1.png" target="_blank" rel="noreferrer">
+        <img src="../../assets/generated/characters/key_art/immortal_cultivator_key_art_v1.png" alt="修仙者立绘" loading="lazy">
+      </a>
+      <p>职业立绘裁切，可用于职业选择或概念说明。</p>
+      <code>assets/generated/characters/key_art/immortal_cultivator_key_art_v1.png</code>
+    </article>
+    
+
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>机械师立绘</h3>
+        
+      </div>
+      <a class="asset-media" href="../../assets/generated/characters/key_art/mechanist_key_art_v1.png" target="_blank" rel="noreferrer">
+        <img src="../../assets/generated/characters/key_art/mechanist_key_art_v1.png" alt="机械师立绘" loading="lazy">
+      </a>
+      <p>职业立绘裁切，可用于职业选择或概念说明。</p>
+      <code>assets/generated/characters/key_art/mechanist_key_art_v1.png</code>
+    </article>
+    
+
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>孽龙立绘</h3>
+        
+      </div>
+      <a class="asset-media" href="../../assets/generated/characters/key_art/nielong_key_art_v1.png" target="_blank" rel="noreferrer">
+        <img src="../../assets/generated/characters/key_art/nielong_key_art_v1.png" alt="孽龙立绘" loading="lazy">
+      </a>
+      <p>职业立绘裁切，可用于职业选择或概念说明。</p>
+      <code>assets/generated/characters/key_art/nielong_key_art_v1.png</code>
+    </article>
+    </div>
+    </section>
+
+    <section id="cards">
+      <h2>16张样例卡</h2>
+      <p class="note">这组卡用于讨论卡牌视觉结构，不代表最终卡牌数值。主策可以先评论卡名、卡图语义和职业辨识度；技术侧维护 JSON、脚本和 Godot UI 实现。</p>
+      
+            <section class="class-block">
+              <h3>武道家</h3>
+              <div class="card-strip">
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/ma_rainbow_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/ma_rainbow_01.png" alt="虚空拳"></a>
+                  <figcaption>彩 · 虚空拳</figcaption>
+                </figure>
+                
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/ma_gold_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/ma_gold_01.png" alt="双拳开山"></a>
+                  <figcaption>金 · 双拳开山</figcaption>
+                </figure>
+                
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/ma_blue_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/ma_blue_01.png" alt="沉身蓄力"></a>
+                  <figcaption>蓝 · 沉身蓄力</figcaption>
+                </figure>
+                
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/ma_white_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/ma_white_01.png" alt="缠拳布"></a>
+                  <figcaption>白 · 缠拳布</figcaption>
+                </figure>
+                </div>
+            </section>
+            
+
+            <section class="class-block">
+              <h3>修仙者</h3>
+              <div class="card-strip">
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/ic_rainbow_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/ic_rainbow_01.png" alt="万剑法轮"></a>
+                  <figcaption>彩 · 万剑法轮</figcaption>
+                </figure>
+                
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/ic_gold_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/ic_gold_01.png" alt="三剑成阵"></a>
+                  <figcaption>金 · 三剑成阵</figcaption>
+                </figure>
+                
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/ic_blue_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/ic_blue_01.png" alt="袖里雷"></a>
+                  <figcaption>蓝 · 袖里雷</figcaption>
+                </figure>
+                
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/ic_white_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/ic_white_01.png" alt="养剑葫"></a>
+                  <figcaption>白 · 养剑葫</figcaption>
+                </figure>
+                </div>
+            </section>
+            
+
+            <section class="class-block">
+              <h3>机械师</h3>
+              <div class="card-strip">
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/me_rainbow_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/me_rainbow_01.png" alt="破日机心"></a>
+                  <figcaption>彩 · 破日机心</figcaption>
+                </figure>
+                
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/me_gold_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/me_gold_01.png" alt="机关巨臂"></a>
+                  <figcaption>金 · 机关巨臂</figcaption>
+                </figure>
+                
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/me_blue_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/me_blue_01.png" alt="裂盘调试"></a>
+                  <figcaption>蓝 · 裂盘调试</figcaption>
+                </figure>
+                
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/me_white_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/me_white_01.png" alt="小型机心"></a>
+                  <figcaption>白 · 小型机心</figcaption>
+                </figure>
+                </div>
+            </section>
+            
+
+            <section class="class-block">
+              <h3>孽龙</h3>
+              <div class="card-strip">
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/nl_rainbow_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/nl_rainbow_01.png" alt="孽月龙首"></a>
+                  <figcaption>彩 · 孽月龙首</figcaption>
+                </figure>
+                
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/nl_gold_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/nl_gold_01.png" alt="碎福成咒"></a>
+                  <figcaption>金 · 碎福成咒</figcaption>
+                </figure>
+                
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/nl_blue_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/nl_blue_01.png" alt="幽冷龙目"></a>
+                  <figcaption>蓝 · 幽冷龙目</figcaption>
+                </figure>
+                
+                <figure class="card-sample">
+                  <a href="../../assets/generated/cards/rendered_v2/nl_white_01.png" target="_blank" rel="noreferrer"><img src="../../assets/generated/cards/rendered_v2/nl_white_01.png" alt="逆鳞符布"></a>
+                  <figcaption>白 · 逆鳞符布</figcaption>
+                </figure>
+                </div>
+            </section>
+            
+    </section>
+
+    <section id="sprites">
+      <h2>单职业待机 GIF</h2>
+      <div class="grid">
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>武道家</h3>
+        <span>GIF</span>
+      </div>
+      <a class="asset-media" href="../../godot/assets/characters_v2/martial_artist/martial_artist_idle.gif" target="_blank" rel="noreferrer">
+        <img src="../../godot/assets/characters_v2/martial_artist/martial_artist_idle.gif" alt="武道家" loading="lazy">
+      </a>
+      <p>单职业待机 GIF，可直接嵌入 Notion 或 issue。</p>
+      <code>godot/assets/characters_v2/martial_artist/martial_artist_idle.gif</code>
+    </article>
+    
+
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>修仙者</h3>
+        <span>GIF</span>
+      </div>
+      <a class="asset-media" href="../../godot/assets/characters_v2/immortal_cultivator/immortal_cultivator_idle.gif" target="_blank" rel="noreferrer">
+        <img src="../../godot/assets/characters_v2/immortal_cultivator/immortal_cultivator_idle.gif" alt="修仙者" loading="lazy">
+      </a>
+      <p>单职业待机 GIF，可直接嵌入 Notion 或 issue。</p>
+      <code>godot/assets/characters_v2/immortal_cultivator/immortal_cultivator_idle.gif</code>
+    </article>
+    
+
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>机械师</h3>
+        <span>GIF</span>
+      </div>
+      <a class="asset-media" href="../../godot/assets/characters_v2/mechanist/mechanist_idle.gif" target="_blank" rel="noreferrer">
+        <img src="../../godot/assets/characters_v2/mechanist/mechanist_idle.gif" alt="机械师" loading="lazy">
+      </a>
+      <p>单职业待机 GIF，可直接嵌入 Notion 或 issue。</p>
+      <code>godot/assets/characters_v2/mechanist/mechanist_idle.gif</code>
+    </article>
+    
+
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>孽龙</h3>
+        <span>GIF</span>
+      </div>
+      <a class="asset-media" href="../../godot/assets/characters_v2/nielong/nielong_idle.gif" target="_blank" rel="noreferrer">
+        <img src="../../godot/assets/characters_v2/nielong/nielong_idle.gif" alt="孽龙" loading="lazy">
+      </a>
+      <p>单职业待机 GIF，可直接嵌入 Notion 或 issue。</p>
+      <code>godot/assets/characters_v2/nielong/nielong_idle.gif</code>
+    </article>
+    </div>
+    </section>
+
+    <section id="docs">
+      <h2>文档与验证</h2>
+      <div class="grid">
+        
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>帧展开复核图</h3>
+        <span>QA</span>
+      </div>
+      <a class="asset-media" href="../../assets/generated/_metadata/sprite_v2_frame_strip.png" target="_blank" rel="noreferrer">
+        <img src="../../assets/generated/_metadata/sprite_v2_frame_strip.png" alt="帧展开复核图" loading="lazy">
+      </a>
+      <p>静态检查每个职业的6帧是否居中、连贯。</p>
+      <code>assets/generated/_metadata/sprite_v2_frame_strip.png</code>
+    </article>
+    
+        
+    <article class="asset-card">
+      <div class="asset-head">
+        <h3>旧卡牌模板v1对照</h3>
+        <span>Archive</span>
+      </div>
+      <a class="asset-media" href="../../assets/generated/cards/rendered/sample_deck_board.png" target="_blank" rel="noreferrer">
+        <img src="../../assets/generated/cards/rendered/sample_deck_board.png" alt="旧卡牌模板v1对照" loading="lazy">
+      </a>
+      <p>保留对照，说明为什么v2改成职业暗色下半区。</p>
+      <code>assets/generated/cards/rendered/sample_deck_board.png</code>
+    </article>
+    
+      </div>
+      <p class="note">验证报告：<code>assets/generated/_metadata/verify_art_assets.json</code>、<code>assets/generated/_metadata/sprite_verify_v2_rows.json</code>、<code>docs/art/final_ai_art_v1_validation.md</code>。</p>
+    </section>
+  </main>
+  <footer>
+    Generated by Codex. Source assets and scripts are kept in this repository so the gallery can be rebuilt.
+  </footer>
+</body>
+</html>

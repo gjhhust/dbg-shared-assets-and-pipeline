@@ -1,0 +1,74 @@
+{
+  "card_size": [512, 768],
+  "art_ratio": 0.40,
+  "classes": {
+    "martial_artist": {
+      "name": "武道家",
+      "bg": "#4b1d17",
+      "panel": "#6b2a1b",
+      "accent": "#c58a2d",
+      "text_box": "#8b3a24"
+    },
+    "immortal_cultivator": {
+      "name": "修仙者",
+      "bg": "#173847",
+      "panel": "#1f5b63",
+      "accent": "#9ccbb8",
+      "text_box": "#2f6f79"
+    },
+    "mechanist": {
+      "name": "机械师",
+      "bg": "#273027",
+      "panel": "#4d412b",
+      "accent": "#42a9a3",
+      "text_box": "#5a5135"
+    },
+    "nielong": {
+      "name": "孽龙",
+      "bg": "#201c3c",
+      "panel": "#2f254d",
+      "accent": "#6fb989",
+      "text_box": "#403064"
+    }
+  },
+  "rarities": {
+    "rainbow": {
+      "name": "彩",
+      "color": "#d6b0ff",
+      "secondary": "#83d9c9"
+    },
+    "gold": {
+      "name": "金",
+      "color": "#d09a32",
+      "secondary": "#6d4a1f"
+    },
+    "blue": {
+      "name": "蓝",
+      "color": "#406cae",
+      "secondary": "#1e2f5c"
+    },
+    "white": {
+      "name": "白",
+      "color": "#ded8ca",
+      "secondary": "#8a8378"
+    }
+  },
+  "cards": [
+    {"id": "ma_rainbow_01", "class": "martial_artist", "rarity": "rainbow", "art": "assets/generated/cards/art_windows/martial_artist_rainbow.png", "title": "虚空拳"},
+    {"id": "ma_gold_01", "class": "martial_artist", "rarity": "gold", "art": "assets/generated/cards/art_windows/martial_artist_gold.png", "title": "双拳开山"},
+    {"id": "ma_blue_01", "class": "martial_artist", "rarity": "blue", "art": "assets/generated/cards/art_windows/martial_artist_blue.png", "title": "沉身蓄力"},
+    {"id": "ma_white_01", "class": "martial_artist", "rarity": "white", "art": "assets/generated/cards/art_windows/martial_artist_white.png", "title": "缠拳布"},
+    {"id": "ic_rainbow_01", "class": "immortal_cultivator", "rarity": "rainbow", "art": "assets/generated/cards/art_windows/immortal_cultivator_rainbow.png", "title": "万剑法轮"},
+    {"id": "ic_gold_01", "class": "immortal_cultivator", "rarity": "gold", "art": "assets/generated/cards/art_windows/immortal_cultivator_gold.png", "title": "三剑成阵"},
+    {"id": "ic_blue_01", "class": "immortal_cultivator", "rarity": "blue", "art": "assets/generated/cards/art_windows/immortal_cultivator_blue.png", "title": "袖里雷"},
+    {"id": "ic_white_01", "class": "immortal_cultivator", "rarity": "white", "art": "assets/generated/cards/art_windows/immortal_cultivator_white.png", "title": "养剑葫"},
+    {"id": "me_rainbow_01", "class": "mechanist", "rarity": "rainbow", "art": "assets/generated/cards/art_windows/mechanist_rainbow.png", "title": "破日机心"},
+    {"id": "me_gold_01", "class": "mechanist", "rarity": "gold", "art": "assets/generated/cards/art_windows/mechanist_gold.png", "title": "机关巨臂"},
+    {"id": "me_blue_01", "class": "mechanist", "rarity": "blue", "art": "assets/generated/cards/art_windows/mechanist_blue.png", "title": "裂盘调试"},
+    {"id": "me_white_01", "class": "mechanist", "rarity": "white", "art": "assets/generated/cards/art_windows/mechanist_white.png", "title": "小型机心"},
+    {"id": "nl_rainbow_01", "class": "nielong", "rarity": "rainbow", "art": "assets/generated/cards/art_windows/nielong_rainbow.png", "title": "孽月龙首"},
+    {"id": "nl_gold_01", "class": "nielong", "rarity": "gold", "art": "assets/generated/cards/art_windows/nielong_gold.png", "title": "碎福成咒"},
+    {"id": "nl_blue_01", "class": "nielong", "rarity": "blue", "art": "assets/generated/cards/art_windows/nielong_blue.png", "title": "幽冷龙目"},
+    {"id": "nl_white_01", "class": "nielong", "rarity": "white", "art": "assets/generated/cards/art_windows/nielong_white.png", "title": "逆鳞符布"}
+  ]
+}

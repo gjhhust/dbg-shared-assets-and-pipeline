@@ -1,0 +1,565 @@
+{
+  "ok": true,
+  "classes": {
+    "immortal_cultivator": {
+      "ok": true,
+      "frame_count": 6,
+      "max_centroid_jump": 14.294310835603087,
+      "area_ratio": 1.269777397260274,
+      "frames": [
+        {
+          "path": "godot/assets/characters/immortal_cultivator/idle/idle_00.png",
+          "bbox": [
+            12,
+            0,
+            180,
+            188
+          ],
+          "bbox_center": [
+            96.0,
+            94.0
+          ],
+          "centroid": [
+            96.07625918683839,
+            97.80149686467534
+          ],
+          "bbox_size": [
+            168,
+            188
+          ],
+          "alpha_pixels": 14831
+        },
+        {
+          "path": "godot/assets/characters/immortal_cultivator/idle/idle_01.png",
+          "bbox": [
+            13,
+            1,
+            178,
+            188
+          ],
+          "bbox_center": [
+            95.5,
+            94.5
+          ],
+          "centroid": [
+            94.10580450262533,
+            96.8875062936057
+          ],
+          "bbox_size": [
+            165,
+            187
+          ],
+          "alpha_pixels": 13903
+        },
+        {
+          "path": "godot/assets/characters/immortal_cultivator/idle/idle_02.png",
+          "bbox": [
+            4,
+            3,
+            192,
+            187
+          ],
+          "bbox_center": [
+            98.0,
+            95.0
+          ],
+          "centroid": [
+            80.2083245595564,
+            100.23225942303642
+          ],
+          "bbox_size": [
+            188,
+            184
+          ],
+          "alpha_pixels": 14247
+        },
+        {
+          "path": "godot/assets/characters/immortal_cultivator/idle/idle_03.png",
+          "bbox": [
+            0,
+            5,
+            192,
+            187
+          ],
+          "bbox_center": [
+            96.0,
+            96.0
+          ],
+          "centroid": [
+            74.42158335121219,
+            99.05270685832797
+          ],
+          "bbox_size": [
+            192,
+            182
+          ],
+          "alpha_pixels": 13983
+        },
+        {
+          "path": "godot/assets/characters/immortal_cultivator/idle/idle_04.png",
+          "bbox": [
+            0,
+            4,
+            192,
+            188
+          ],
+          "bbox_center": [
+            96.0,
+            96.0
+          ],
+          "centroid": [
+            73.08387645225277,
+            99.40641824879569
+          ],
+          "bbox_size": [
+            192,
+            184
+          ],
+          "alpha_pixels": 14116
+        },
+        {
+          "path": "godot/assets/characters/immortal_cultivator/idle/idle_05.png",
+          "bbox": [
+            31,
+            4,
+            157,
+            188
+          ],
+          "bbox_center": [
+            94.0,
+            96.0
+          ],
+          "centroid": [
+            81.16241438356164,
+            98.79760273972603
+          ],
+          "bbox_size": [
+            126,
+            184
+          ],
+          "alpha_pixels": 11680
+        }
+      ]
+    },
+    "martial_artist": {
+      "ok": true,
+      "frame_count": 6,
+      "max_centroid_jump": 19.605587673825326,
+      "area_ratio": 1.246967385777584,
+      "frames": [
+        {
+          "path": "godot/assets/characters/martial_artist/idle/idle_00.png",
+          "bbox": [
+            4,
+            25,
+            188,
+            188
+          ],
+          "bbox_center": [
+            96.0,
+            106.5
+          ],
+          "centroid": [
+            100.73332556649386,
+            117.70087959457098
+          ],
+          "bbox_size": [
+            184,
+            163
+          ],
+          "alpha_pixels": 17167
+        },
+        {
+          "path": "godot/assets/characters/martial_artist/idle/idle_01.png",
+          "bbox": [
+            4,
+            36,
+            192,
+            188
+          ],
+          "bbox_center": [
+            98.0,
+            112.0
+          ],
+          "centroid": [
+            91.36545240893066,
+            122.86320591691435
+          ],
+          "bbox_size": [
+            188,
+            152
+          ],
+          "alpha_pixels": 14467
+        },
+        {
+          "path": "godot/assets/characters/martial_artist/idle/idle_02.png",
+          "bbox": [
+            0,
+            41,
+            192,
+            188
+          ],
+          "bbox_center": [
+            96.0,
+            114.5
+          ],
+          "centroid": [
+            78.61117164233312,
+            123.9819132708651
+          ],
+          "bbox_size": [
+            192,
+            147
+          ],
+          "alpha_pixels": 13767
+        },
+        {
+          "path": "godot/assets/characters/martial_artist/idle/idle_03.png",
+          "bbox": [
+            0,
+            38,
+            192,
+            188
+          ],
+          "bbox_center": [
+            96.0,
+            113.0
+          ],
+          "centroid": [
+            74.37327026263767,
+            125.51920361479807
+          ],
+          "bbox_size": [
+            192,
+            150
+          ],
+          "alpha_pixels": 14164
+        },
+        {
+          "path": "godot/assets/characters/martial_artist/idle/idle_04.png",
+          "bbox": [
+            0,
+            44,
+            192,
+            188
+          ],
+          "bbox_center": [
+            96.0,
+            116.0
+          ],
+          "centroid": [
+            74.2066708446487,
+            124.90063366060859
+          ],
+          "bbox_size": [
+            192,
+            144
+          ],
+          "alpha_pixels": 14361
+        },
+        {
+          "path": "godot/assets/characters/martial_artist/idle/idle_05.png",
+          "bbox": [
+            26,
+            5,
+            160,
+            187
+          ],
+          "bbox_center": [
+            93.0,
+            96.0
+          ],
+          "centroid": [
+            82.34593041032227,
+            107.06439185470556
+          ],
+          "bbox_size": [
+            134,
+            182
+          ],
+          "alpha_pixels": 16353
+        }
+      ]
+    },
+    "mechanist": {
+      "ok": true,
+      "frame_count": 6,
+      "max_centroid_jump": 9.818811915767004,
+      "area_ratio": 1.5,
+      "frames": [
+        {
+          "path": "godot/assets/characters/mechanist/idle/idle_00.png",
+          "bbox": [
+            17,
+            4,
+            175,
+            192
+          ],
+          "bbox_center": [
+            96.0,
+            98.0
+          ],
+          "centroid": [
+            89.60416666666667,
+            86.2880130597015
+          ],
+          "bbox_size": [
+            158,
+            188
+          ],
+          "alpha_pixels": 12864
+        },
+        {
+          "path": "godot/assets/characters/mechanist/idle/idle_01.png",
+          "bbox": [
+            6,
+            4,
+            189,
+            192
+          ],
+          "bbox_center": [
+            97.5,
+            98.0
+          ],
+          "centroid": [
+            79.8428166069295,
+            85.22729988052569
+          ],
+          "bbox_size": [
+            183,
+            188
+          ],
+          "alpha_pixels": 13392
+        },
+        {
+          "path": "godot/assets/characters/mechanist/idle/idle_02.png",
+          "bbox": [
+            0,
+            7,
+            192,
+            192
+          ],
+          "bbox_center": [
+            96.0,
+            99.5
+          ],
+          "centroid": [
+            73.81872267220987,
+            85.32406279119776
+          ],
+          "bbox_size": [
+            192,
+            185
+          ],
+          "alpha_pixels": 13951
+        },
+        {
+          "path": "godot/assets/characters/mechanist/idle/idle_03.png",
+          "bbox": [
+            0,
+            7,
+            192,
+            192
+          ],
+          "bbox_center": [
+            96.0,
+            99.5
+          ],
+          "centroid": [
+            74.83479502345503,
+            85.63797674892923
+          ],
+          "bbox_size": [
+            192,
+            185
+          ],
+          "alpha_pixels": 14709
+        },
+        {
+          "path": "godot/assets/characters/mechanist/idle/idle_04.png",
+          "bbox": [
+            0,
+            5,
+            192,
+            192
+          ],
+          "bbox_center": [
+            96.0,
+            98.5
+          ],
+          "centroid": [
+            80.49286703601108,
+            83.1432132963989
+          ],
+          "bbox_size": [
+            192,
+            187
+          ],
+          "alpha_pixels": 14440
+        },
+        {
+          "path": "godot/assets/characters/mechanist/idle/idle_05.png",
+          "bbox": [
+            36,
+            4,
+            151,
+            192
+          ],
+          "bbox_center": [
+            93.5,
+            98.0
+          ],
+          "centroid": [
+            78.6051397103814,
+            83.4626759127065
+          ],
+          "bbox_size": [
+            115,
+            188
+          ],
+          "alpha_pixels": 9806
+        }
+      ]
+    },
+    "nielong": {
+      "ok": true,
+      "frame_count": 6,
+      "max_centroid_jump": 14.220105640225231,
+      "area_ratio": 1.2111878093253452,
+      "frames": [
+        {
+          "path": "godot/assets/characters/nielong/idle/idle_00.png",
+          "bbox": [
+            4,
+            17,
+            192,
+            188
+          ],
+          "bbox_center": [
+            98.0,
+            102.5
+          ],
+          "centroid": [
+            92.58519275229851,
+            110.45765901392548
+          ],
+          "bbox_size": [
+            188,
+            171
+          ],
+          "alpha_pixels": 18599
+        },
+        {
+          "path": "godot/assets/characters/nielong/idle/idle_01.png",
+          "bbox": [
+            4,
+            27,
+            192,
+            188
+          ],
+          "bbox_center": [
+            98.0,
+            107.5
+          ],
+          "centroid": [
+            81.72105127875595,
+            114.24180696568564
+          ],
+          "bbox_size": [
+            188,
+            161
+          ],
+          "alpha_pixels": 15562
+        },
+        {
+          "path": "godot/assets/characters/nielong/idle/idle_02.png",
+          "bbox": [
+            0,
+            34,
+            192,
+            188
+          ],
+          "bbox_center": [
+            96.0,
+            111.0
+          ],
+          "centroid": [
+            75.3735347746809,
+            117.38688460536598
+          ],
+          "bbox_size": [
+            192,
+            154
+          ],
+          "alpha_pixels": 15356
+        },
+        {
+          "path": "godot/assets/characters/nielong/idle/idle_03.png",
+          "bbox": [
+            0,
+            34,
+            192,
+            188
+          ],
+          "bbox_center": [
+            96.0,
+            111.0
+          ],
+          "centroid": [
+            78.38984103328366,
+            118.67107550919026
+          ],
+          "bbox_size": [
+            192,
+            154
+          ],
+          "alpha_pixels": 16104
+        },
+        {
+          "path": "godot/assets/characters/nielong/idle/idle_04.png",
+          "bbox": [
+            0,
+            34,
+            192,
+            188
+          ],
+          "bbox_center": [
+            96.0,
+            111.0
+          ],
+          "centroid": [
+            85.34243919633415,
+            113.68141228997767
+          ],
+          "bbox_size": [
+            192,
+            154
+          ],
+          "alpha_pixels": 17022
+        },
+        {
+          "path": "godot/assets/characters/nielong/idle/idle_05.png",
+          "bbox": [
+            0,
+            20,
+            188,
+            188
+          ],
+          "bbox_center": [
+            94.0,
+            104.0
+          ],
+          "centroid": [
+            71.87359751730723,
+            118.24230126521843
+          ],
+          "bbox_size": [
+            188,
+            168
+          ],
+          "alpha_pixels": 16756
+        }
+      ]
+    }
+  }
+}

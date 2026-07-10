@@ -1,0 +1,2342 @@
+{
+  "cards_rendered": {
+    "count": 17,
+    "items": [
+      {
+        "path": "assets/generated/cards/rendered/ic_blue_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/ic_gold_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/ic_rainbow_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/ic_white_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/ma_blue_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/ma_gold_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/ma_rainbow_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/ma_white_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/me_blue_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/me_gold_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/me_rainbow_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/me_white_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/nl_blue_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/nl_gold_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/nl_rainbow_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/nl_white_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered/sample_deck_board.png",
+        "size": [
+          2198,
+          3222
+        ],
+        "mode": "RGBA",
+        "has_transparency": false,
+        "ok": true
+      }
+    ]
+  },
+  "cards_rendered_v2": {
+    "count": 17,
+    "items": [
+      {
+        "path": "assets/generated/cards/rendered_v2/ic_blue_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/ic_gold_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/ic_rainbow_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/ic_white_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/ma_blue_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/ma_gold_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/ma_rainbow_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/ma_white_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/me_blue_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/me_gold_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/me_rainbow_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/me_white_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/nl_blue_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/nl_gold_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/nl_rainbow_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/nl_white_01.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/rendered_v2/sample_deck_board_v2.png",
+        "size": [
+          2198,
+          3222
+        ],
+        "mode": "RGBA",
+        "has_transparency": false,
+        "ok": true
+      }
+    ]
+  },
+  "card_layers": {
+    "count": 64,
+    "items": [
+      {
+        "path": "assets/generated/cards/layers/ic_blue_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_blue_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_blue_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_blue_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_gold_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_gold_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_gold_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_gold_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_rainbow_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_rainbow_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_rainbow_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_rainbow_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_white_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_white_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_white_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ic_white_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_blue_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_blue_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_blue_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_blue_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_gold_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_gold_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_gold_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_gold_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_rainbow_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_rainbow_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_rainbow_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_rainbow_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_white_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_white_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_white_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/ma_white_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_blue_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_blue_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_blue_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_blue_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_gold_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_gold_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_gold_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_gold_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_rainbow_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_rainbow_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_rainbow_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_rainbow_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_white_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_white_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_white_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/me_white_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_blue_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_blue_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_blue_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_blue_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_gold_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_gold_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_gold_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_gold_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_rainbow_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_rainbow_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_rainbow_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_rainbow_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_white_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_white_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_white_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers/nl_white_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      }
+    ]
+  },
+  "card_layers_v2": {
+    "count": 64,
+    "items": [
+      {
+        "path": "assets/generated/cards/layers_v2/ic_blue_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_blue_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_blue_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_blue_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_gold_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_gold_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_gold_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_gold_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_rainbow_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_rainbow_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_rainbow_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_rainbow_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_white_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_white_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_white_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ic_white_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_blue_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_blue_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_blue_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_blue_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_gold_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_gold_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_gold_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_gold_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_rainbow_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_rainbow_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_rainbow_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_rainbow_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_white_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_white_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_white_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/ma_white_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_blue_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_blue_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_blue_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_blue_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_gold_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_gold_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_gold_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_gold_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_rainbow_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_rainbow_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_rainbow_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_rainbow_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_white_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_white_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_white_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/me_white_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_blue_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_blue_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_blue_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_blue_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_gold_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_gold_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_gold_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_gold_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_rainbow_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_rainbow_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_rainbow_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_rainbow_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_white_01/01_class_bg.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_white_01/02_rarity_art_frame.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_white_01/03_ai_art_window.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/layers_v2/nl_white_01/04_ui_text_placeholders.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      }
+    ]
+  },
+  "card_art_windows": {
+    "count": 16,
+    "items": [
+      {
+        "path": "assets/generated/cards/art_windows/immortal_cultivator_blue.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/immortal_cultivator_gold.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/immortal_cultivator_rainbow.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/immortal_cultivator_white.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/martial_artist_blue.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/martial_artist_gold.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/martial_artist_rainbow.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/martial_artist_white.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/mechanist_blue.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/mechanist_gold.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/mechanist_rainbow.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/mechanist_white.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/nielong_blue.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/nielong_gold.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/nielong_rainbow.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/cards/art_windows/nielong_white.png",
+        "size": [
+          448,
+          320
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      }
+    ]
+  },
+  "key_art": {
+    "count": 4,
+    "items": [
+      {
+        "path": "assets/generated/characters/key_art/immortal_cultivator_key_art_v1.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/characters/key_art/martial_artist_key_art_v1.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/characters/key_art/mechanist_key_art_v1.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      },
+      {
+        "path": "assets/generated/characters/key_art/nielong_key_art_v1.png",
+        "size": [
+          512,
+          768
+        ],
+        "mode": "RGB",
+        "has_transparency": false,
+        "ok": true
+      }
+    ]
+  },
+  "godot_idle_frames": {
+    "count": 24,
+    "items": [
+      {
+        "path": "godot/assets/characters/immortal_cultivator/idle/idle_00.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/immortal_cultivator/idle/idle_01.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/immortal_cultivator/idle/idle_02.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/immortal_cultivator/idle/idle_03.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/immortal_cultivator/idle/idle_04.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/immortal_cultivator/idle/idle_05.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/martial_artist/idle/idle_00.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/martial_artist/idle/idle_01.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/martial_artist/idle/idle_02.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/martial_artist/idle/idle_03.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/martial_artist/idle/idle_04.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/martial_artist/idle/idle_05.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/mechanist/idle/idle_00.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/mechanist/idle/idle_01.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/mechanist/idle/idle_02.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/mechanist/idle/idle_03.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/mechanist/idle/idle_04.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/mechanist/idle/idle_05.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/nielong/idle/idle_00.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/nielong/idle/idle_01.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/nielong/idle/idle_02.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/nielong/idle/idle_03.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/nielong/idle/idle_04.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters/nielong/idle/idle_05.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      }
+    ]
+  },
+  "godot_idle_frames_v2": {
+    "count": 24,
+    "items": [
+      {
+        "path": "godot/assets/characters_v2/immortal_cultivator/idle/idle_00.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/immortal_cultivator/idle/idle_01.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/immortal_cultivator/idle/idle_02.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/immortal_cultivator/idle/idle_03.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/immortal_cultivator/idle/idle_04.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/immortal_cultivator/idle/idle_05.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/martial_artist/idle/idle_00.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/martial_artist/idle/idle_01.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/martial_artist/idle/idle_02.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/martial_artist/idle/idle_03.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/martial_artist/idle/idle_04.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/martial_artist/idle/idle_05.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/mechanist/idle/idle_00.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/mechanist/idle/idle_01.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/mechanist/idle/idle_02.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/mechanist/idle/idle_03.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/mechanist/idle/idle_04.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/mechanist/idle/idle_05.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/nielong/idle/idle_00.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/nielong/idle/idle_01.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/nielong/idle/idle_02.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/nielong/idle/idle_03.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/nielong/idle/idle_04.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      },
+      {
+        "path": "godot/assets/characters_v2/nielong/idle/idle_05.png",
+        "size": [
+          192,
+          192
+        ],
+        "mode": "RGBA",
+        "has_transparency": true,
+        "ok": true
+      }
+    ]
+  }
+}
