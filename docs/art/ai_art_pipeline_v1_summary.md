@@ -24,7 +24,7 @@ Status: rough prototype, usable for human review.
 | Verification | `assets/generated/_metadata/verify_art_assets.json` | passed |
 | Sprite QA | `assets/generated/_metadata/sprite_verify_v2_rows.json` | passed |
 | Local gallery | `docs/art/gallery_v1.html` | human review entry |
-| Public gallery | `https://gjhhust.github.io/dbg-art-prototype-assets/` | Notion / QQ share entry |
+| Public gallery | `https://gjhhust.github.io/dbg-shared-assets-and-pipeline/` | Notion / QQ share entry |
 
 ## Current Commands
 

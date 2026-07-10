@@ -6,8 +6,8 @@
 
 ## 快速入口
 
-- GitHub 仓库：https://github.com/gjhhust/dbg-art-prototype-assets
-- GitHub Pages 画廊：https://gjhhust.github.io/dbg-art-prototype-assets/
+- GitHub 仓库：https://github.com/gjhhust/dbg-shared-assets-and-pipeline
+- GitHub Pages 画廊：https://gjhhust.github.io/dbg-shared-assets-and-pipeline/
 - 公开画廊：`index.html` / `docs/art/gallery_v1.html`
 - 卡牌样例：`assets/generated/cards/rendered_v2/sample_deck_board_v2.png`
 - Q版待机总览：`assets/generated/characters/spritesheet_rows_v2/four_classes_idle_preview_v2.gif`

@@ -17,11 +17,11 @@ Status: collaboration entry index for the current AI-art prototype.
 
 | Purpose | URL |
 | --- | --- |
-| GitHub repository | https://github.com/gjhhust/dbg-art-prototype-assets |
-| GitHub Pages gallery | https://gjhhust.github.io/dbg-art-prototype-assets/ |
-| Q idle overview GIF | https://raw.githubusercontent.com/gjhhust/dbg-art-prototype-assets/main/assets/generated/characters/spritesheet_rows_v2/four_classes_idle_preview_v2.gif |
-| Card board v2 | https://raw.githubusercontent.com/gjhhust/dbg-art-prototype-assets/main/assets/generated/cards/rendered_v2/sample_deck_board_v2.png |
-| Key art board | https://raw.githubusercontent.com/gjhhust/dbg-art-prototype-assets/main/assets/generated/characters/style_exploration/four_classes_style_exploration_v5_saturated_dragon_mechanist.png |
+| GitHub repository | https://github.com/gjhhust/dbg-shared-assets-and-pipeline |
+| GitHub Pages gallery | https://gjhhust.github.io/dbg-shared-assets-and-pipeline/ |
+| Q idle overview GIF | https://raw.githubusercontent.com/gjhhust/dbg-shared-assets-and-pipeline/main/assets/generated/characters/spritesheet_rows_v2/four_classes_idle_preview_v2.gif |
+| Card board v2 | https://raw.githubusercontent.com/gjhhust/dbg-shared-assets-and-pipeline/main/assets/generated/cards/rendered_v2/sample_deck_board_v2.png |
+| Key art board | https://raw.githubusercontent.com/gjhhust/dbg-shared-assets-and-pipeline/main/assets/generated/characters/style_exploration/four_classes_style_exploration_v5_saturated_dragon_mechanist.png |
 
 ## Embedded Preview
 
@@ -34,5 +34,5 @@ file-upload://398de175-4ec2-8156-8795-00b215fa533c
 It is only a fallback. The authoritative public gallery is:
 
 ```text
-https://gjhhust.github.io/dbg-art-prototype-assets/
+https://gjhhust.github.io/dbg-shared-assets-and-pipeline/
 ```
