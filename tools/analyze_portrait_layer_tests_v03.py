@@ -8,7 +8,7 @@ import math
 import statistics
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageStat
+from PIL import Image, ImageChops, ImageFilter, ImageStat
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -69,6 +69,51 @@ def remove_key(image: Image.Image, key: tuple[int, int, int]) -> Image.Image:
             distance = math.sqrt((r - key[0]) ** 2 + (g - key[1]) ** 2 + (b - key[2]) ** 2)
             alpha = int(max(0.0, min(1.0, (distance - transparent) / (opaque - transparent))) * 255)
             target[x, y] = (r, g, b, alpha)
+    return out
+
+
+def key_like(rgb: tuple[int, int, int], key: tuple[int, int, int]) -> bool:
+    spill = [index for index, value in enumerate(key) if value >= max(key) - 20]
+    other = [index for index in range(3) if index not in spill]
+    if not spill or not other:
+        return False
+    spill_strength = min(rgb[index] for index in spill)
+    other_strength = max(rgb[index] for index in other)
+    return spill_strength - other_strength >= 14
+
+
+def decontaminate_edge(image: Image.Image, key: tuple[int, int, int], radius: int = 6) -> Image.Image:
+    rgba = image.convert("RGBA")
+    alpha = rgba.getchannel("A")
+    foreground = alpha.point(lambda value: 255 if value > 8 else 0)
+    eroded = foreground.filter(ImageFilter.MinFilter(7))
+    edge = ImageChops.subtract(foreground, eroded)
+    source = rgba.load()
+    edge_pixels = edge.load()
+    out = rgba.copy()
+    target = out.load()
+
+    for y in range(rgba.height):
+        for x in range(rgba.width):
+            if edge_pixels[x, y] == 0:
+                continue
+            red, green, blue, opacity = source[x, y]
+            if opacity == 0 or (opacity >= 245 and not key_like((red, green, blue), key)):
+                continue
+            replacement = None
+            for distance in range(1, radius + 1):
+                for yy in range(max(0, y - distance), min(rgba.height, y + distance + 1)):
+                    for xx in range(max(0, x - distance), min(rgba.width, x + distance + 1)):
+                        rr, gg, bb, aa = source[xx, yy]
+                        if aa >= 250 and not key_like((rr, gg, bb), key):
+                            replacement = (rr, gg, bb)
+                            break
+                    if replacement:
+                        break
+                if replacement:
+                    break
+            if replacement:
+                target[x, y] = (*replacement, opacity)
     return out
 
 
@@ -160,10 +205,18 @@ def main() -> None:
                 aura = remove_key(aura_chroma, aura_actual_key)
                 physical.save(panel_dir / "physical_alpha.png", optimize=True)
                 aura.save(panel_dir / "aura_alpha.png", optimize=True)
+                physical_decontaminated = decontaminate_edge(physical, physical_actual_key)
+                aura_decontaminated = decontaminate_edge(aura, aura_actual_key)
+                physical_decontaminated.save(
+                    panel_dir / "physical_alpha_decontaminated.png", optimize=True
+                )
+                aura_decontaminated.save(
+                    panel_dir / "aura_alpha_decontaminated.png", optimize=True
+                )
 
                 reconstruction = Image.new("RGBA", combined.size, (247, 240, 225, 255))
-                reconstruction.alpha_composite(aura)
-                reconstruction.alpha_composite(physical)
+                reconstruction.alpha_composite(aura_decontaminated)
+                reconstruction.alpha_composite(physical_decontaminated)
                 reconstruction_rgb = reconstruction.convert("RGB")
                 reconstruction_rgb.save(panel_dir / "script_reconstruction.png", optimize=True)
 

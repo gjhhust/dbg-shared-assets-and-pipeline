@@ -53,7 +53,7 @@
             "partial_alpha_fraction": 0.0551,
             "corner_alpha_max": 0
           },
-          "reconstruction_mean_abs_difference": 26.717,
+          "reconstruction_mean_abs_difference": 26.474,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         },
@@ -106,7 +106,7 @@
             "partial_alpha_fraction": 0.0545,
             "corner_alpha_max": 0
           },
-          "reconstruction_mean_abs_difference": 19.094,
+          "reconstruction_mean_abs_difference": 18.738,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         },
@@ -159,7 +159,7 @@
             "partial_alpha_fraction": 0.0658,
             "corner_alpha_max": 255
           },
-          "reconstruction_mean_abs_difference": 44.929,
+          "reconstruction_mean_abs_difference": 44.725,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         },
@@ -212,7 +212,7 @@
             "partial_alpha_fraction": 0.0617,
             "corner_alpha_max": 0
           },
-          "reconstruction_mean_abs_difference": 43.032,
+          "reconstruction_mean_abs_difference": 42.696,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         }
@@ -267,7 +267,7 @@
             "partial_alpha_fraction": 0.055,
             "corner_alpha_max": 0
           },
-          "reconstruction_mean_abs_difference": 27.962,
+          "reconstruction_mean_abs_difference": 27.666,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         },
@@ -320,7 +320,7 @@
             "partial_alpha_fraction": 0.0523,
             "corner_alpha_max": 0
           },
-          "reconstruction_mean_abs_difference": 19.647,
+          "reconstruction_mean_abs_difference": 19.29,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         },
@@ -373,7 +373,7 @@
             "partial_alpha_fraction": 0.0645,
             "corner_alpha_max": 120
           },
-          "reconstruction_mean_abs_difference": 44.904,
+          "reconstruction_mean_abs_difference": 44.773,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         },
@@ -426,7 +426,7 @@
             "partial_alpha_fraction": 0.0564,
             "corner_alpha_max": 0
           },
-          "reconstruction_mean_abs_difference": 46.6,
+          "reconstruction_mean_abs_difference": 46.442,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         }
@@ -483,7 +483,7 @@
             "partial_alpha_fraction": 0.0295,
             "corner_alpha_max": 1
           },
-          "reconstruction_mean_abs_difference": 44.022,
+          "reconstruction_mean_abs_difference": 43.866,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         },
@@ -536,7 +536,7 @@
             "partial_alpha_fraction": 0.0467,
             "corner_alpha_max": 0
           },
-          "reconstruction_mean_abs_difference": 40.898,
+          "reconstruction_mean_abs_difference": 40.747,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         },
@@ -589,7 +589,7 @@
             "partial_alpha_fraction": 0.0116,
             "corner_alpha_max": 0
           },
-          "reconstruction_mean_abs_difference": 48.667,
+          "reconstruction_mean_abs_difference": 48.716,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         },
@@ -642,7 +642,7 @@
             "partial_alpha_fraction": 0.0128,
             "corner_alpha_max": 0
           },
-          "reconstruction_mean_abs_difference": 27.588,
+          "reconstruction_mean_abs_difference": 27.773,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         }
@@ -697,7 +697,7 @@
             "partial_alpha_fraction": 0.0274,
             "corner_alpha_max": 0
           },
-          "reconstruction_mean_abs_difference": 44.815,
+          "reconstruction_mean_abs_difference": 44.744,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         },
@@ -750,7 +750,7 @@
             "partial_alpha_fraction": 0.0402,
             "corner_alpha_max": 0
           },
-          "reconstruction_mean_abs_difference": 41.055,
+          "reconstruction_mean_abs_difference": 40.926,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         },
@@ -803,7 +803,7 @@
             "partial_alpha_fraction": 0.0116,
             "corner_alpha_max": 0
           },
-          "reconstruction_mean_abs_difference": 46.773,
+          "reconstruction_mean_abs_difference": 46.891,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         },
@@ -856,7 +856,7 @@
             "partial_alpha_fraction": 0.0131,
             "corner_alpha_max": 0
           },
-          "reconstruction_mean_abs_difference": 26.728,
+          "reconstruction_mean_abs_difference": 26.962,
           "pixel_registration_pass": false,
           "chroma_technical_pass": true
         }
@@ -867,7 +867,7 @@
     "triptych_count": 16,
     "chroma_technical_pass_count": 16,
     "pixel_registration_pass_count": 0,
-    "reconstruction_difference_min": 19.094,
-    "reconstruction_difference_max": 48.667
+    "reconstruction_difference_min": 18.738,
+    "reconstruction_difference_max": 48.716
   }
 }

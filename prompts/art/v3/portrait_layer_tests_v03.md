@@ -42,6 +42,8 @@ Use pass 1 as the exact identity and registration target. Rebuild the same tript
 - 色键均匀、透明角落干净：说明可以脚本抠图。
 - 三栏人物看似相同：只说明概念保持较好。
 - 脚本重组与左栏仍有差异：说明 GPT 不是像素级真实分层，生产阶段仍需 ComfyUI、蒙版或人工拆层。
+- 即使背景能完整变透明，只要人物边缘仍出现绿色、洋红或红色色边，就不能标记为正式抠图通过。
+- 本轮结果已证明高饱和色键会污染复杂笔刷边缘；此 Prompt 作为审计实验保留，不升级为正式生产 Prompt。
 
 ## 过程保留
 
